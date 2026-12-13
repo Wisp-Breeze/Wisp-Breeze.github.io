@@ -11,6 +11,31 @@
     <meta charset="UTF-8">
     <title>首页 | Wisp Breeze</title>
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f9fcfb;
+            background-image: url('assets/images/shared-scene.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            overflow: hidden;
+        }
+        .scene {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 6vh;
+        }
         @font-face {
             font-family: 'Varela Round';
             src: url('assets/fonts/Varela Round/VarelaRound-Regular.woff2') format('woff2');
@@ -18,69 +43,95 @@
             font-style: normal;
             font-display: swap;
         }
-        nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            background-color: transparent;
-            display: flex;
+        nav{
+            background-color: #00000000;
+            width: 100vw;
             align-items: center;
-            justify-content: flex-end;
+            justify-content: space-between;
+            padding: 2vh 2vw 2vh 2vw;
+            box-sizing: border-box;
+            ul {
+                list-style: none;
+                background-color: transparent;
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                gap: 1.5vw;
+            }
+            li {
+                display: flex;
+            }
+            a {
+                 color: #333333;
+                 text-decoration: none;
+                 display: block;
+                 padding: 1vh 2vw;
+                font-size: 0.9rem;
+                border-radius: 999vh;
+                background-color: #0000000D;
+                transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
+            }
+            a:hover {
+                background-color: #0000001A;
+                box-shadow: 0 0.5vh 1.5vh #37AEA233;
+                transform: translateY(-0.2vh);
+            }
+            .logo{
+                margin-right: auto;
+                display: flex;
+                align-items: center;
+                gap: 0.8vw;
+            }
+            .logo img{
+                height: 8vh;
+                display: block;
+            }
+            .logo .logo-text {
+                font-family: 'Varela Round', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+                font-size: 1.6rem;
+                font-weight: 400;
+                color: #37AEA2;
+                letter-spacing: 0.025em;
+                transform: translateY(-0.2vh);
+                -webkit-text-stroke: 0.03em #37AEA2;
+            }
         }
-        nav li {
-            display: inline-block;
-        }
-        nav a {
-            color: #333333;
-            text-decoration: none;
-            display: block;
-            padding: 20px 80px;
-        }
-        nav a:hover {
-            background-color: rgba(0, 0, 0, 0.05);
-        }
-        nav .logo{
-            margin-right: auto;
-            padding-left: 20px;
+        .scene-box {
+            background-color: #c8e6e2;
+            border-radius: 3vh;
+            width: 90vw;
+            height: 76vh;
+            padding: 3vh 1.13vw 2vh 1.13vw;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 8px;
+            justify-content: flex-start;
+            overflow-y: auto;
+            box-shadow: 0 0.4vh 1.6vh #0000000F, 0 0 0 1px #FFFFFF4D inset;
         }
-        nav .logo img{
-            height: 60px;
-            display: block;
-        }
-        nav .logo .logo-text {
-            font-family: 'Varela Round', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
-            font-size: 20px;
-            font-weight: 400;
-            color: #37AEA2;
-            letter-spacing: 0.025em;
-            transform: translateY(-2px);
-            -webkit-text-stroke: 0.03em #37AEA2;
-        }
-        body {
+        .about {
+            color: #1a1a1a;
             margin: 0;
-            background-color: #f9fcfb;
-            background-image: url('assets/images/shared-scene.png');
-            background-repeat: no-repeat;
-            background-position: center;
-            background-size: cover;
-            background-attachment: fixed;
+            font-size: 3.2vh;
         }
     </style>
 </head>
 <body>
-<nav>
-    <ul>
-        <li class="logo">
-            <img src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
-            <span class="logo-text">Wisp Breeze</span>
-        </li>
-        <li><a href="404.html">菜单</a></li>
-        <li><a href="404.html">菜单</a></li>
-        <li><a href="404.html">菜单</a></li>
-    </ul>
-</nav>
+<div class="scene">
+    <nav>
+        <ul>
+            <li class="logo">
+                <img src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
+                <span class="logo-text">Wisp Breeze</span>
+            </li>
+            <li><a href="404.html">作品合集</a></li>
+            <li><a href="404.html">联系方式</a></li>
+            <li><a href="404.html">玩家名片</a></li>
+        </ul>
+    </nav>
+    <div class="scene-box">
+        <h2 class="about">TEST</h2>
+    </div>
+</div>
 </body>
 </html>

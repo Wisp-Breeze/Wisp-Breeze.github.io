@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +10,77 @@
     <link rel="manifest" href="assets/icons/site.webmanifest">
     <meta charset="UTF-8">
     <title>首页 | Wisp Breeze</title>
+    <style>
+        @font-face {
+            font-family: 'Varela Round';
+            src: url('assets/fonts/Varela Round/VarelaRound-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        nav li {
+            display: inline-block;
+        }
+        nav a {
+            color: #333333;
+            text-decoration: none;
+            display: block;
+            padding: 20px 80px;
+        }
+        nav a:hover {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+        nav .logo{
+            margin-right: auto;
+            padding-left: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        nav .logo img{
+            height: 60px;
+            display: block;
+        }
+        nav .logo .logo-text {
+            font-family: 'Varela Round', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: #37AEA2;
+            letter-spacing: 0.025em;
+            transform: translateY(-2px);
+            -webkit-text-stroke: 0.03em #37AEA2;
+        }
+        body {
+            margin: 0;
+            background-color: #f9fcfb;
+            background-image: url('assets/images/shared-scene.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+    </style>
 </head>
 <body>
-
+<nav>
+    <ul>
+        <li class="logo">
+            <img src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
+            <span class="logo-text">Wisp Breeze</span>
+        </li>
+        <li><a href="404.html">菜单</a></li>
+        <li><a href="404.html">菜单</a></li>
+        <li><a href="404.html">菜单</a></li>
+    </ul>
+</nav>
 </body>
 </html>

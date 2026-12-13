@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <title>页面未找到 · 404</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #87CEEB 0%, #E0F6FF 100%) fixed;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: "Microsoft YaHei", sans-serif;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        .logo {
+            width: 100px;
+            margin-bottom: 10px;
+        }
+        h1 { font-size: 4rem; margin-bottom: 10px; }
+        p { font-size: 1.2rem; margin-bottom: 30px; color: #555; }
+        .enter-btn {
+            padding: 10px 20px;
+            border: 1px solid #333;
+            border-radius: 20px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s;
+        }
+        .enter-btn:hover { background: #333; color: #fff; }
+        .dots::after {
+            content: "";
+            animation: blink 2s infinite;
+        }
+        @keyframes blink {
+            0%   { content: ""; }
+            25%  { content: "."; }
+            50%  { content: ".."; }
+            75%  { content: "..."; }
+            100% { content: ""; }
+        }
+    </style>
+</head>
+<body>
+<img class="logo" src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
+
+<h1>404</h1>
+<p>此地址配置的站点不包含所请求的文件<br>没找到呢<span class="dots"></span></p>
+<a class="enter-btn" href="home.html">进入首页 →</a>
+</body>
+</html>

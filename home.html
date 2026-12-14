@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="icon" href="assets/icons/favicon.ico">
     <link rel="manifest" href="assets/icons/site.webmanifest">
-    <meta charset="UTF-8">
+    <script src="js/device-detect.js"></script>
     <title>首页 | Wisp Breeze</title>
     <style>
         * {
@@ -16,25 +16,20 @@
             padding: 0;
             box-sizing: border-box;
         }
-        body {
-            margin: 0;
-            padding: 0;
+        html，body {
+            width: 100vw;
+            height: 100vh;
+            box-sizing: border-box;
             background-color: #f9fcfb;
+        }
+        body {
+            padding: 2vw;
             background-image: url('assets/images/shared-scene.png');
             background-repeat: no-repeat;
-            background-position: center;
+            background-position: center center;
             background-size: cover;
             background-attachment: fixed;
             overflow: hidden;
-        }
-        .scene {
-            width: 100vw;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-            gap: 6vh;
         }
         @font-face {
             font-family: 'Varela Round';
@@ -43,13 +38,15 @@
             font-style: normal;
             font-display: swap;
         }
-        nav{
+        nav {
+            display: block;
             background-color: #00000000;
             width: 100vw;
             align-items: center;
             justify-content: space-between;
             padding: 2vh 2vw 2vh 2vw;
             box-sizing: border-box;
+
             ul {
                 list-style: none;
                 background-color: transparent;
@@ -58,34 +55,40 @@
                 justify-content: flex-end;
                 gap: 1.5vw;
             }
+
             li {
                 display: flex;
             }
+
             a {
-                 color: #333333;
-                 text-decoration: none;
-                 display: block;
-                 padding: 1vh 2vw;
+                color: #333333;
+                text-decoration: none;
+                display: block;
+                padding: 1vh 2vw;
                 font-size: 0.9rem;
                 border-radius: 999vh;
                 background-color: #0000000D;
                 transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
             }
+
             a:hover {
                 background-color: #0000001A;
                 box-shadow: 0 0.5vh 1.5vh #37AEA233;
                 transform: translateY(-0.2vh);
             }
-            .logo{
+
+            .logo {
                 margin-right: auto;
                 display: flex;
                 align-items: center;
                 gap: 0.8vw;
             }
-            .logo img{
+
+            .logo img {
                 height: 8vh;
                 display: block;
             }
+
             .logo .logo-text {
                 font-family: 'Varela Round', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
                 font-size: 1.6rem;
@@ -96,42 +99,19 @@
                 -webkit-text-stroke: 0.03em #37AEA2;
             }
         }
-        .scene-box {
-            background-color: #c8e6e2;
-            border-radius: 3vh;
-            width: 90vw;
-            height: 76vh;
-            padding: 3vh 1.13vw 2vh 1.13vw;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-            overflow-y: auto;
-            box-shadow: 0 0.4vh 1.6vh #0000000F, 0 0 0 1px #FFFFFF4D inset;
-        }
-        .about {
-            color: #1a1a1a;
-            margin: 0;
-            font-size: 3.2vh;
-        }
     </style>
 </head>
 <body>
-<div class="scene">
-    <nav>
-        <ul>
-            <li class="logo">
-                <img src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
-                <span class="logo-text">Wisp Breeze</span>
-            </li>
-            <li><a href="404.html">作品合集</a></li>
-            <li><a href="404.html">联系方式</a></li>
-            <li><a href="404.html">玩家名片</a></li>
-        </ul>
-    </nav>
-    <div class="scene-box">
-        <h2 class="about">TEST</h2>
-    </div>
-</div>
+<nav>
+    <ul>
+        <li class="logo">
+            <img src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
+            <span class="logo-text">Wisp Breeze</span>
+        </li>
+        <li><a href="404.html">作品合集</a></li>
+        <li><a href="404.html">联系方式</a></li>
+        <li><a href="404.html">玩家名片</a></li>
+    </ul>
+</nav>
 </body>
 </html>

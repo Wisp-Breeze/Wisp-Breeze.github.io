@@ -1,0 +1,82 @@
+<!-- 版权所有 (c) 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <script src="js/device-detect.js"></script>
+    <title>页面未找到 · 404</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            height: 100dvh;
+            margin: 0;
+        }
+        body {
+            background: linear-gradient(135deg, #87CEEB 0%, #E0F6FF 100%) fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+            color: #333333;
+            text-align: center;
+            padding: 2vh 5.33vw;
+        }
+        .logo {
+            width: 16vw;
+            margin-bottom: 1.5vh;
+        }
+        h1 {
+            font-size: 4.8vh;
+            margin-bottom: 1vh;
+        }
+        p {
+            font-size: 1.6vh;
+            line-height: 1.8;
+            margin-bottom: 3vh;
+            color: #555555;
+        }
+        .enter-btn {
+            padding: 1vh 4.8vw;
+            border: 0.1vh solid #333333;
+            border-radius: 99.9vh;
+            text-decoration: none;
+            color: #333333;
+            transition: all 0.3s ease;
+        }
+        .enter-btn:hover,
+        .enter-btn:active {
+            background: #333333;
+            color: #ffffff;
+        }
+        .dots::after {
+            content: "";
+            animation: blink 2s infinite;
+        }
+        @keyframes blink {
+            0%   { content: ""; }
+            25%  { content: "."; }
+            50%  { content: ".."; }
+            75%  { content: "..."; }
+            100% { content: ""; }
+        }
+    </style>
+</head>
+<body>
+<img class="logo" src="assets/ui/logo-512x512.webp" alt="Wisp Breeze">
+
+<h1>404</h1>
+<p>此地址配置的站点不包含所请求的文件<br>没找到呢喵<span class="dots"></span></p>
+<a class="enter-btn" href="home-m.html">进入首页 →</a>
+</body>
+</html>

@@ -17,7 +17,7 @@
             padding: 0;
             box-sizing: border-box;
         }
-        html，body {
+        html, body {
             width: 100vw;
             height: 100vh;
             box-sizing: border-box;
@@ -52,7 +52,7 @@
                 display: flex;
                 align-items: center;
                 justify-content: flex-end;
-                gap: 1.5vw;
+                gap: 0.84vw;
             }
 
             li {
@@ -64,7 +64,7 @@
                 text-decoration: none;
                 display: block;
                 padding: 1vh 1.2vw;
-                font-size: 0.9rem;
+                font-size: 0.9em;
                 border-radius: 999vh;
                 background-color: #0000000D;
                 transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
@@ -80,7 +80,7 @@
                 margin-right: auto;
                 display: flex;
                 align-items: center;
-                gap: 0.8vw;
+                gap: 0.45vw;
             }
 
             .logo img {
@@ -90,12 +90,106 @@
 
             .logo .logo-text {
                 font-family: 'Varela Round', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
-                font-size: 1.6rem;
+                font-size: 1.6em;
                 font-weight: 500;
                 color: #37AEA2;
                 letter-spacing: 0.025em;
                 transform: translateY(-0.2vh);
                 -webkit-text-stroke: 0.03em #37AEA2;
+            }
+        }
+        .scene {
+            background-color: #00000000;
+            width: 100vw;
+            height: 100vh;
+            padding: 8vh 4.5vw;
+            box-sizing: border-box;
+
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4vh 2.25vw;
+            align-content: flex-start;
+
+            & > * {
+                width: 45vw;
+                height: 33vh;
+                border-radius: 6vh;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .about-me {
+                background-color: #E5737326;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #E5737333;
+
+                .text {
+                    position: absolute;
+                    left: 50%;
+                }
+
+                .images {
+                    position: absolute;
+                }
+            }
+            .about-me:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #E5737340, inset 0 1px 0 #FFFFFF99;
+            }
+
+            .portfolio {
+                background-color: #81C78426;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #81C78433;
+
+                .text {
+                    position: absolute;
+                }
+
+                .images {
+                    position: absolute;
+                }
+            }
+            .portfolio:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #81C78440, inset 0 1px 0 #FFFFFF99;
+            }
+
+            .game-profile {
+                background-color: #64B5F526;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #64B5F533;
+
+                .text {
+                    position: absolute;
+                }
+
+                .images {
+                    position: absolute;
+                }
+            }
+            .game-profile:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #64B5F540, inset 0 1px 0 #FFFFFF99;
+            }
+
+            .test {
+                background-color: #FFD54F2E;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #FFD54F3D;
+
+                .text {
+                    position: absolute;
+                }
+
+                .images {
+                    position: absolute;
+                }
+            }
+            .test:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #FFD54F4D, inset 0 1px 0 #FFFFFF99;
             }
         }
     </style>
@@ -110,5 +204,35 @@
         <li><a href="404.html">联系我</a></li>
     </ul>
 </nav>
+<div class="scene">
+    <a href="#" class="about-me">
+        <h2 class="text">关于我</h2>
+        <div class="images">
+
+        </div>
+    </a>
+
+    <a href="#" class="portfolio">
+        <h2 class="text">作品集</h2>
+        <div class="images">
+
+        </div>
+    </a>
+
+    <a href="#" class="game-profile">
+        <h2 class="text">游戏档案</h2>
+        <div class="images">
+
+        </div>
+    </a>
+
+    <a href="#" class="test">
+        <h2 class="text">预留</h2>
+        <div class="images">
+
+        </div>
+    </a>
+
+</div>
 </body>
 </html>

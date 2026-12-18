@@ -70,6 +70,35 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
     许可证全文：assets/fonts/Varela Round/OFL.txt
     该文件为第三方资产，不适用本项目代码的 Elastic License，
     依其自带 OFL 条款使用。
+    未修改字体文件。
+
+  天王星像素 (Uranus Pixel 11Px) 字体
+    来源: https://github.com/scott0107000/Uranus-Pixel
+    作者: Luke Liu
+    版权方: 文泉驿信任委员会 (Board of Trustees), FangQ, Firefly
+    许可证: GNU General Public License v2 (GPL-2.0,附加文档嵌入许可条款)
+    许可证全文: assets/fonts/UranusPixel/LICENSE.txt
+    该文件为第三方资产，不适用本项目代码的 Elastic License,
+    依其自带 GPL-2.0 条款使用。本项目仅作网页字体引用,
+    未修改字体文件。
+
+  平方上上谦体 (PingFangSSQianTi) 字体
+    来源: 罗庄区平方造字设计中心
+    授权方式: 作者声明 (免费商用, 无标准开源许可证文本)
+    授权公告: assets/fonts/PingFangSSQianTi/平方上上谦体_授权公告.pdf
+    该文件为第三方资产, 不适用本项目代码的 Elastic License,
+    依作者公开发布的授权公告条款使用。本项目仅作网页字体引用,
+    未修改字体文件。
+
+  ClawdMono 字体（爪迹等宽 Clawd Mono）
+    来源: https://github.com/Carlown/Clawd-Mono/
+    作者: Carlown
+    版本: v1.0
+    许可证: Arphic Public License
+    许可证全文: assets/fonts/ClawdMono/LICENSE-ARPHIC.txt
+    该文件为第三方资产, 不适用本项目代码的 Elastic License,
+    依其自带 Arphic 条款使用。本项目仅作网页字体引用,
+    未修改字体文件。
 
 除上述条目外，本项目未引入其他第三方组件。
 

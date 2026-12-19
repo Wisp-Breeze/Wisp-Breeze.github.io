@@ -3,7 +3,14 @@ const notice = `
 <p>本文件为项目资产权属总览声明（NOTICE）。各部分的详细条款见下方对应文件，本文件与其指向的文件共同构成完整权属说明。</p>
 
 <h2 id="notice-0">0. AI 生成内容声明</h2>
-<p>本项目部分资产属于 AI 生成内容（详见第 3 条所列图像资产）。相关生成内容的使用与标识，依《腾讯元宝用户服务协议》执行：</p>
+<p>本项目部分资产属于 AI 生成内容（详见第 3 条所列图像资产），生成工具为腾讯元宝（Tencent Yuanbao）。</p>
+<p>【权利归属】依《腾讯元宝用户服务协议》第 5.3 条，上述生成内容的权利归本人（或依法享有相关知识产权的权利人）所有。</p>
+<p>【AI 标识】依《人工智能生成合成内容标识办法》及《互联网信息服务深度合成管理规定》，本声明以显著方式标明上述内容系由人工智能生成。</p>
+<p>【关于水印】上述图像通过腾讯元宝官方“无水印保存”功能导出，未使用任何第三方去水印工具。
+    本人知悉：去除显式水印不免除本人在后续使用、传播时依法主动、显著标明 AI 生成属性的义务，相关责任由本人承担；
+    文件隐式标识（元数据数字指纹）予以保留，未作移除或篡改。
+    去水印操作遵循腾讯元宝客户端内相关规则（存档见 <code>TencentYuanbao-AI-Watermark-Removal-Rules.md</code>），
+    完整条款以腾讯官方公示为准。</p>
 <p>《腾讯元宝用户服务协议》<br>
 https://rule.tencent.com/rule/202403110001</p>
 <p>依该协议要求，本声明以显著方式标明上述内容系由人工智能生成。</p>
@@ -13,9 +20,15 @@ https://rule.tencent.com/rule/202403110001</p>
 <p>本项目源代码（HTML / JavaScript / CSS 及相关脚本）以 Elastic License 2.0（源码可用，非 OSI 开源许可）授权。</p>
 <p>详见：<code>LICENSE</code><br>
 校验：LICENSE 文件采用 SHA-256 哈希锚定，防止被恶意篡改或冒名替换。<br>
-初始版本 v1.0 (2026-12-14)<br>
-LICENSE SHA-256：<br>
-<code>a5a106b788b394718d5ff0ee068f0527ccb820c194db999b4438fa7655a0de31</code></p>
+初始版本 v1.0（2026-12-14）<br>
+LICENSE SHA-256（按获取方式区分）：</p>
+<ul>
+  <li>LF 版本（GitHub 存储 / Unix / 网页 Raw 下载，3280 字节）：
+    <code>7914f6d3dc7ced53f42081c32019006a94a0e2dfdd47375ff962768ece8af06a8</code></li>
+  <li>CRLF 版本（Windows git clone 默认检出，3327 字节）：
+    <code>a5a106b788b394718d5ff0ee068f0527ccb820c194db999b4438fa7655a0de31</code></li>
+</ul>
+<p>两者内容完全一致，差异仅源于 Windows 换行符转换（core.autocrlf=true），属正常现象。。</p>
 
 
 <h2 id="notice-2">2. 徽标 / 商标</h2>
@@ -24,19 +37,18 @@ LICENSE SHA-256：<br>
 权属声明：<code>assets/logo-copyright/COPYRIGHT.md</code><br>
 使用政策 / 授权方式：<code>assets/logo-copyright/LICENSE-LOGO</code></p>
 
-
-<h2 id="notice-3">3. AI 生成图像资产</h2>
-<p>以下图像由权利人使用腾讯元宝生成，属权利人本人资产，对外发布时依第 0 条标明 AI 生成：</p>
-<p><code>assets/images/index-scene-*.webp</code><br>
-（晨 / 午 / 暮 / 夜，含移动端 -m 版本）</p>
-<p>其权利归属依《腾讯元宝用户服务协议》第 5.3 条；未经书面授权，禁止复制、修改、再分发或商业使用。</p>
-
-
-<h2 id="notice-4">4. 徽标衍生文件</h2>
+<h2 id="notice-3">3. 徽标衍生文件</h2>
 <p>以下文件为徽标的衍生使用形态，权属与第 2 条一致：</p>
 <p><code>assets/icons/</code> 下全部网站 / PWA 图标：<br>
 favicon*.png、favicon.ico、android-chrome-*.png、apple-touch-icon.png、site.webmanifest<br>
 <code>assets/logo-copyright/</code> 目录下全部徽标源文件与声明文件</p>
+
+
+<h2 id="notice-4">4. AI 生成图像资产</h2>
+<p>以下图像由权利人使用腾讯元宝生成，属权利人本人资产，对外发布时依第 0 条标明 AI 生成：</p>
+<p><code>assets/images/index-scene-*.webp</code><br>
+（晨 / 午 / 暮 / 夜，含移动端 -m 版本）</p>
+<p>权利人在此放弃对上述图像的一切权利主张，任何人可自由复制、修改、再分发与商业使用，无需署名、无需授权、无任何限制</p>
 
 
 <h2 id="notice-5">5. 第三方组件</h2>
@@ -52,7 +64,7 @@ favicon*.png、favicon.ico、android-chrome-*.png、apple-touch-icon.png、site.
 <p>来源：https://github.com/scott0107000/Uranus-Pixel<br>
 作者：Luke Liu<br>
 版权方：文泉驿信任委员会 (Board of Trustees), FangQ, Firefly<br>
-许可证：GNU General Public License v2 (GPL-2.0, 附加文档嵌入许可条款)<br>
+许可证：GNU General Public License v2 <br>
 许可证全文：<code>assets/fonts/UranusPixel/LICENSE.txt</code><br>
 该文件为第三方资产，不适用本项目代码的 Elastic License，依其自带 GPL-2.0 条款使用。本项目仅作网页字体引用，未修改字体文件。</p>
 
@@ -69,6 +81,14 @@ favicon*.png、favicon.ico、android-chrome-*.png、apple-touch-icon.png、site.
 许可证：Arphic Public License<br>
 许可证全文：<code>assets/fonts/ClawdMono/LICENSE-ARPHIC.txt</code><br>
 该文件为第三方资产，不适用本项目代码的 Elastic License，依其自带 Arphic 条款使用。本项目仅作网页字体引用，未修改字体文件。</p>
+
+<h3>YomengScript 字体</h3>
+<p>来源：https://github.com/l-thoms/YomengScript-Font<br>
+作者：Thoms Liu<br>
+许可证：SIL Open Font License 1.1<br>
+许可证全文：<code>assets/fonts/YomengScript/SIL_Open_Font_License_1.1.txt</code><br>
+该文件为第三方资产，不适用本项目代码的 Elastic License，依其自带 OFL 1.1 条款使用。未修改字体文件。</p>
+
 <p>除上述条目外，本项目未引入其他第三方组件。</p>
 
 

@@ -8,11 +8,24 @@ Wisp Breeze (Wisp-Breeze.github.io)
 
 0. AI 生成内容声明
 ------------------
-本项目部分资产属于 AI 生成内容（详见第 3 条所列图像资产）。
-相关生成内容的使用与标识，依《腾讯元宝用户服务协议》执行：
+本项目部分资产属于 AI 生成内容（详见第 3 条所列图像资产），
+生成工具为腾讯元宝（TencentYuanbao）。
 
-  《腾讯元宝用户服务协议》
-  https://rule.tencent.com/rule/202403110001
+【权利归属】依《腾讯元宝用户服务协议》第 5.3 条，上述生成内容
+的权利归本人（或依法享有相关知识产权的权利人）所有。
+
+【AI 标识】依《人工智能生成合成内容标识办法》及《互联网信息服务
+深度合成管理规定》，本声明以显著方式标明上述内容系由人工智能生成。
+
+【关于水印】上述图像通过腾讯元宝官方“无水印保存”功能导出，未使用
+任何第三方去水印工具。本人知悉：去除显式水印不免除本人在后续使用、
+传播时依法主动、显著标明 AI 生成属性的义务，相关责任由本人承担；
+文件隐式标识（元数据数字指纹）予以保留，未作移除或篡改。去水印操作
+遵循腾讯元宝客户端内相关规则（存档见 TencentYuanbao-AI-Watermark-
+Removal-Rules.md），完整条款以腾讯官方公示为准。
+
+《腾讯元宝用户服务协议》
+https://rule.tencent.com/rule/202403110001
 
 依该协议要求，本声明以显著方式标明上述内容系由人工智能生成。
 
@@ -22,11 +35,15 @@ Wisp Breeze (Wisp-Breeze.github.io)
 本项目源代码（HTML / JavaScript / CSS 及相关脚本）以
 Elastic License 2.0（源码可用，非 OSI 开源许可）授权。
 
-  详见：LICENSE
-  校验：LICENSE 文件采用 SHA-256 哈希锚定，防止被恶意篡改或冒名替换。
-        初始版本 v1.0 (2026-12-14)
-        LICENSE SHA-256：
-        a5a106b788b394718d5ff0ee068f0527ccb820c194db999b4438fa7655a0de31
+详见：LICENSE
+校验：LICENSE 文件采用 SHA-256 哈希锚定，防止被恶意篡改或冒名替换。
+      初始版本 v1.0（2026-12-14）
+      LICENSE SHA-256（按获取方式区分）：
+        - LF 版本（GitHub 存储 / Unix / 网页 Raw 下载，3280 字节）：
+          7914f6d3dc7ced53f42081c32019006a94a0e2dfdd47375ff962768ece8af06a8
+        - CRLF 版本（Windows git clone 默认检出，3327 字节）：
+          a5a106b788b394718d5ff0ee068f0527ccb820c194db999b4438fa7655a0de31
+      两者内容完全一致，差异仅源于 Windows 换行符转换（core.autocrlf=true），属正常现象。
 
 
 2. 徽标 / 商标
@@ -39,19 +56,7 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
   使用政策 / 授权方式：assets/logo-copyright/LICENSE-LOGO
 
 
-3. AI 生成图像资产
-------------------
-以下图像由权利人使用腾讯元宝生成，属权利人本人资产，
-对外发布时依第 0 条标明 AI 生成：
-
-  assets/images/index-scene-*.webp
-    （晨 / 午 / 暮 / 夜，含移动端 -m 版本）
-
-其权利归属依《腾讯元宝用户服务协议》第 5.3 条；未经书面授权，
-禁止复制、修改、再分发或商业使用。
-
-
-4. 徽标衍生文件
+3. 徽标衍生文件
 ----------------
 以下文件为徽标的衍生使用形态，权属与第 2 条一致：
 
@@ -59,6 +64,18 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
     favicon*.png、favicon.ico、
     android-chrome-*.png、apple-touch-icon.png、site.webmanifest
   assets/logo-copyright/ 目录下全部徽标源文件与声明文件
+
+
+4. AI 生成图像资产
+------------------
+以下图像由权利人使用腾讯元宝生成，属权利人本人资产，
+对外发布时依第 0 条标明 AI 生成：
+
+  assets/images/index-scene-*.webp
+    （晨 / 午 / 暮 / 夜，含移动端 -m 版本）
+
+权利人在此放弃对上述图像的一切权利主张，任何人可自由复制、
+修改、再分发与商业使用，无需署名、无需授权、无任何限制。
 
 
 5. 第三方组件
@@ -75,7 +92,7 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
     来源: https://github.com/scott0107000/Uranus-Pixel
     作者: Luke Liu
     版权方: 文泉驿信任委员会 (Board of Trustees), FangQ, Firefly
-    许可证: GNU General Public License v2 (GPL-2.0,附加文档嵌入许可条款)
+    许可证: GNU General Public License v2
     许可证全文: assets/fonts/UranusPixel/LICENSE.txt
     该文件为第三方资产，不适用本项目代码的 Elastic License,
     依其自带 GPL-2.0 条款使用。本项目仅作网页字体引用,
@@ -97,6 +114,15 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
     许可证全文: assets/fonts/ClawdMono/LICENSE-ARPHIC.txt
     该文件为第三方资产, 不适用本项目代码的 Elastic License,
     依其自带 Arphic 条款使用。本项目仅作网页字体引用,
+    未修改字体文件。
+
+  YomengScript（有梦体）字体
+    来源: https://github.com/l-thoms/YomengScript-Font
+    作者: Thoms Liu
+    许可证: SIL Open Font License 1.1
+    许可证全文: assets/fonts/YomengScript/SIL_Open_Font_License_1.1.txt
+    该文件为第三方资产，不适用本项目代码的 Elastic License，
+    依其自带 OFL 1.1 条款使用。本项目仅作网页字体引用，
     未修改字体文件。
 
 除上述条目外，本项目未引入其他第三方组件。

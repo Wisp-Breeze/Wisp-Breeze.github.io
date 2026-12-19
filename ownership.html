@@ -3,6 +3,7 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
@@ -165,49 +166,68 @@
 <div class="scene">
     <nav class="sub-navigation">
         <a href="#introduction">导言</a>
-        <a href="#license">开源许可证（原文）</a>
-        <a href="#notice">项目资产声明（原文）</a>
-        <a href="#copyright">徽标权属声明（原文）</a>
-        <a href="#license-logo">徽标授权许可证（原文）</a>
-        <a href="#contributing">源文件版权声明规范（原文节选）</a>
+        <a href="#license">开源许可证</a>
+        <a href="#notice">项目资产声明</a>
+        <a href="#ai-content-compliance">AI 生成内容合规承诺</a>
+        <a href="#copyright">徽标权属声明</a>
+        <a href="#license-logo">徽标授权许可证</a>
+        <a href="#contributing">源文件版权声明规范</a>
     </nav>
 
     <div class="part">
         <h1 id="introduction" class="top-noe">导言:</h1>
         <div id="introduction-box"></div>
 
-        <h1 id="license">开源许可证(原文）:</h1>
+        <h1 id="license">开源许可证:</h1>
         <div id="license-box"></div>
 
-        <h1 id="notice">项目资产声明（原文）:</h1>
+        <h1 id="notice">项目资产声明:</h1>
         <div id="notice-box"></div>
 
-        <h1 id="copyright">徽标权属声明（原文）:</h1>
+        <h1 id="ai-content-compliance">AI 生成内容合规承诺:</h1>
+        <div id="ai-content-compliance-box"></div>
+
+        <h1 id="copyright">徽标权属声明:</h1>
         <div class="logo-ownership">
             <img  src="assets/logo-copyright/Logo_Ownership_2026-12-16.png" alt="Wisp Breeze">
         </div>
         <div id="copyright-box"></div>
 
-        <h1 id="license-logo">徽标授权许可证（原文）:</h1>
+        <h1 id="license-logo">徽标授权许可证:</h1>
         <div id="license-logo-box"></div>
 
-        <h1 id="contributing">源文件版权声明规范（原文节选）:</h1>
+        <h1 id="contributing">源文件版权声明规范:</h1>
         <div id="contributing-box"></div>
     </div>
 </div>
+<!-- 开源许可证 -->
 <script src="ownership/license.js"></script>
 <script>document.getElementById('license-box').innerHTML = license;</script>
 
+<!-- 项目资产声明 -->
 <script src="ownership/notice.js"></script>
 <script>document.getElementById('notice-box').innerHTML = notice;</script>
 
+<!-- AI 生成内容合规承诺 -->
+<script src="ownership/ai-content-compliance.js"></script>
+<script>document.getElementById('ai-content-compliance-box').innerHTML = compliance;</script>
+
+<!-- 徽标权属声明 -->
 <script src="ownership/copyright.js"></script>
 <script>document.getElementById('copyright-box').innerHTML = copyright;</script>
 
+
+
+<!-- 徽标授权许可证 -->
 <script src="ownership/license-logo.js"></script>
 <script>document.getElementById('license-logo-box').innerHTML = logolicense;</script>
 
+<!-- 源文件版权声明规范 -->
 <script src="ownership/contributing.js"></script>
 <script>document.getElementById('contributing-box').innerHTML = contributing;</script>
+
+<!-- 导言 -->
+<script src="ownership/Introduction.js"></script>
+<script>document.getElementById('introduction-box').innerHTML = Introduction;</script>
 </body>
 </html>

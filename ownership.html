@@ -1,10 +1,213 @@
+<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <script src="js/device-detect.js"></script>
+    <title>知识产权 | Wisp Breeze</title>
 </head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html, body {
+        width: 100vw;
+        height: 100vh;
+        box-sizing: border-box;
+        background-color: #FAFAF8;
+    }
+    body {
+        overflow: hidden;
+    }
+
+    @font-face {
+        font-family: 'VarelaRound';
+        src: url('assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    .main-navigation {
+        display: block;
+        background-color: #00000000;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2vh 2vw 2vh 2vw;
+        box-sizing: border-box;
+        box-shadow: 0 0.5vh 1.5vh #e1e1e1ee;
+
+        ul {
+            list-style: none;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.84vw;
+        }
+
+        li {
+            display: flex;
+            gap: 0.84vw;
+            a {
+                color: #333333;
+                text-decoration: none;
+                display: block;
+                padding: 1vh 1.2vw;
+                font-size: 0.9em;
+                border-radius: 999vh;
+                background-color: #0000000D;
+                transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
+            }
+            a:hover {
+                background-color: #0000001A;
+                box-shadow: 0 0.5vh 1.5vh #37AEA233;
+                transform: translateY(-0.2vh);
+            }
+        }
+        .logo {
+            margin-right: auto;
+            display: flex;
+            align-items: center;
+            gap: 0.45vw;
+        }
+        .logo img {
+            height: 8.5vh;
+            display: block;
+        }
+        .logo .logo-text {
+            font-family: 'VarelaRound', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+            font-size: 1.6em;
+            font-weight: 500;
+            color: #37AEA2;
+            letter-spacing: 0.025em;
+            transform: translateY(-0.2vh);
+            -webkit-text-stroke: 0.03em #37AEA2;
+        }
+    }
+
+    .scene {
+        display: grid;
+        grid-template-columns: 20vw 1fr;
+
+        .sub-navigation {
+            background-color: #F0F4F799;
+            box-shadow: 0.5vw 0 1.5vh #e1e1ee80;
+            height: 87.5vh;
+            width: 20vw;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5em;
+            overflow-y: auto;
+
+            a{
+                text-decoration: none;
+                color: #333333;
+                font-size: 1.1em;
+                padding: 1vh 1.2vw;
+            }
+            a:hover {
+                background-color: #c3c3c355;
+            }
+        }
+
+        .part {
+            width: 80vw;
+            max-height: 87.5vh;
+            padding: 2vh 2vw;
+            overflow-y: auto;
+
+            .logo-ownership{
+                padding: 1.5vmin;
+                background-color: #e0f2f1;
+                width: 53vmin;
+                height: 53vmin;
+                border-radius: 15px;
+                img{
+                    height: 50vmin;
+                    border-radius: 15px;
+                    display: block;
+                }
+            }
+
+            .top-noe{
+                margin-top: 0;
+            }
+            h1 {
+                margin-top: 2em;
+            }
+            h2 {
+                margin-top: 1.5em;
+            }
+
+        }
+    }
+</style>
 <body>
-$END$
+<nav class="main-navigation">
+    <ul>
+        <li class="logo">
+            <img src="assets/logo-copyright/Logo_Web_2026-12-16.webp" alt="Wisp Breeze">
+            <span class="logo-text">Wisp Breeze</span>
+        </li>
+        <li>
+            <a href="home.html">返回首页</a>
+        </li>
+    </ul>
+</nav>
+<div class="scene">
+    <nav class="sub-navigation">
+        <a href="#introduction">导言</a>
+        <a href="#license">开源许可证（原文）</a>
+        <a href="#notice">项目资产声明（原文）</a>
+        <a href="#copyright">徽标权属声明（原文）</a>
+        <a href="#license-logo">徽标授权许可证（原文）</a>
+        <a href="#contributing">源文件版权声明规范（原文节选）</a>
+    </nav>
+
+    <div class="part">
+        <h1 id="introduction" class="top-noe">导言:</h1>
+        <div id="introduction-box"></div>
+
+        <h1 id="license">开源许可证(原文）:</h1>
+        <div id="license-box"></div>
+
+        <h1 id="notice">项目资产声明（原文）:</h1>
+        <div id="notice-box"></div>
+
+        <h1 id="copyright">徽标权属声明（原文）:</h1>
+        <div class="logo-ownership">
+            <img  src="assets/logo-copyright/Logo_Ownership_2026-12-16.png" alt="Wisp Breeze">
+        </div>
+        <div id="copyright-box"></div>
+
+        <h1 id="license-logo">徽标授权许可证（原文）:</h1>
+        <div id="license-logo-box"></div>
+
+        <h1 id="contributing">源文件版权声明规范（原文节选）:</h1>
+        <div id="contributing-box"></div>
+    </div>
+</div>
+<script src="ownership/license.js"></script>
+<script>document.getElementById('license-box').innerHTML = license;</script>
+
+<script src="ownership/notice.js"></script>
+<script>document.getElementById('notice-box').innerHTML = notice;</script>
+
+<script src="ownership/copyright.js"></script>
+<script>document.getElementById('copyright-box').innerHTML = copyright;</script>
+
+<script src="ownership/license-logo.js"></script>
+<script>document.getElementById('license-logo-box').innerHTML = logolicense;</script>
+
+<script src="ownership/contributing.js"></script>
+<script>document.getElementById('contributing-box').innerHTML = contributing;</script>
 </body>
 </html>

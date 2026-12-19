@@ -1,0 +1,299 @@
+<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <script src="js/device-detect.js"></script>
+    <title>首页 | Wisp Breeze</title>
+    <style>
+        /* 移动端设计稿 750×1334（逻辑视口 375×667）：横向用 vw（1vw=3.75px），纵向用 vh（1vh≈6.67px），字号用 em（1em=16px） */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            width: 100vw;
+            height: 100dvh;
+            box-sizing: border-box;
+            background-color: #f9fcfb;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            background-image: url('assets/images/shared-scene.png');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: cover;
+            overflow: hidden;
+        }
+
+        @font-face {
+            font-family: 'VarelaRound';
+            src: url('assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'UranusPixel';
+            src: url('assets/fonts/UranusPixel/Uranus_Pixel_11Px.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'PingFangSSQianTi';
+            src: url('assets/fonts/PingFangSSQianTi/PingFangSSQianTi.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'ClawdMono';
+            src: url('assets/fonts/ClawdMono/ClawdMono.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'YomengScript';
+            src: url('assets/fonts/YomengScript/YomengScript.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        nav {
+            flex: none;
+            display: block;
+            background-color: #00000000;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.8vh 4vw;
+            box-sizing: border-box;
+
+            ul {
+                list-style: none;
+                background-color: transparent;
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                gap: 2vw;
+            }
+
+            li {
+                display: flex;
+                gap: 1.8vw;
+
+                a {
+                    color: #333333;
+                    text-decoration: none;
+                    display: block;
+                    padding: 0.9vh 2.6vw;
+                    font-size: 0.7em;
+                    border-radius: 999vh;
+                    background-color: #0000000D;
+                    transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
+                }
+                a:hover {
+                    background-color: #0000001A;
+                    box-shadow: 0 0.5vh 1.5vh #37AEA233;
+                    transform: translateY(-0.2vh);
+                }
+            }
+
+            .logo {
+                margin-right: auto;
+                display: flex;
+                align-items: center;
+                gap: 1.2vw;
+            }
+
+            .logo img {
+                height: 5.5vh;
+                display: block;
+            }
+
+            .logo .logo-text {
+                font-family: 'VarelaRound', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+                font-size: 1em;
+                font-weight: 500;
+                color: #37AEA2;
+                letter-spacing: 0.025em;
+                white-space: nowrap;
+                transform: translateY(-0.2vh);
+                -webkit-text-stroke: 0.03em #37AEA2;
+            }
+        }
+        .scene {
+            background-color: #00000000;
+            width: 100vw;
+            flex: 1;
+            min-height: 0;
+            padding: 4vh 5vw;
+            box-sizing: border-box;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.4vh 4vw;
+            align-content: center;
+
+            & > * {
+                height: 30vh;
+                border-radius: 5vh;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                position: relative;
+                overflow: hidden;
+            }
+            & > a > h2 {
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                white-space: nowrap;
+                pointer-events: none;
+                z-index: 1;
+            }
+            & > a > div {
+                position: absolute;
+                inset: 2px;
+                border-radius: calc(5vh - 2px);
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                pointer-events: none;
+                z-index: 0;
+                overflow: hidden;
+            }
+            & > a:hover > div {
+                opacity: 1;
+            }
+            & > a > div img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+
+            .about-me {
+                background-color: #E5737326;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #E5737333;
+
+                .about-me-text {
+                    font-family: 'YomengScript', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+                    color: #8a2f3f;
+                    font-size: 1.5em;
+                }
+                .about-me-images {
+                }
+            }
+            .about-me:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #E5737340, inset 0 1px 0 #FFFFFF99;
+            }
+
+            .portfolio {
+                background-color: #81C78426;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #81C78433;
+
+                .portfolio-text {
+                    font-family: 'PingFangSSQianTi', "PingFang SC", "Microsoft YaHei", sans-serif;
+                    color: #1f4d3a;
+                    font-size: 1.6em;
+                }
+                .portfolio-images {
+                }
+            }
+            .portfolio:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #81C78440, inset 0 1px 0 #FFFFFF99;
+            }
+
+            .game-profile {
+                background-color: #64B5F526;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #64B5F533;
+                .game-profile-text {
+                    font-family: 'UranusPixel', "PingFang SC", "Microsoft YaHei", sans-serif;
+                    color: #2c3e6b;
+                    font-size: 1.35em;
+                }
+                .game-profile-images {
+                }
+            }
+            .game-profile:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #64B5F540, inset 0 1px 0 #FFFFFF99;
+            }
+
+            .github {
+                background-color: #FFD54F2E;
+                border: 1px solid #FFFFFF59;
+                box-shadow: 0 0 1.1vh #FFD54F3D;
+                .github-text {
+                    font-family: 'ClawdMono', "PingFang SC", "Microsoft YaHei", sans-serif;
+                    color: #c1820a;
+                    font-size: 1.3em;
+                }
+                .github-images {
+                }
+            }
+            .github:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 1.3vh 2.6vh #FFD54F4D, inset 0 1px 0 #FFFFFF99;
+            }
+        }
+    </style>
+</head>
+<body>
+<nav>
+    <ul>
+        <li class="logo">
+            <img src="assets/logo-copyright/Logo_Web_2026-12-16.webp" alt="Wisp Breeze">
+            <span class="logo-text">Wisp Breeze</span>
+        </li>
+        <li>
+            <a class="contact" href="contact-m.html">联系我</a>
+            <a class="ownership" href="ownership-m.htnl">知识产权</a>
+        </li>
+    </ul>
+</nav>
+<div class="scene">
+    <a href="about-m.html" class="about-me">
+        <h2 class="about-me-text">关于我</h2>
+        <div class="about-me-images">
+
+        </div>
+    </a>
+
+    <a href="portfolio-m.html" class="portfolio">
+        <h2 class="portfolio-text">作品集</h2>
+        <div class="portfolio-images">
+
+        </div>
+    </a>
+
+    <a href="profile-m.html" class="game-profile">
+        <h2 class="game-profile-text">游戏档案</h2>
+        <div class="game-profile-images">
+
+        </div>
+    </a>
+
+    <a href="https://github.com/Wisp-Breeze" target="_blank" rel="noopener noreferrer" class="github">
+        <h2 class="github-text">源码仓库</h2>
+        <div class="github-images">
+
+        </div>
+    </a>
+
+</div>
+</body>
+</html>

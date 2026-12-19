@@ -33,14 +33,14 @@
         }
 
         @font-face {
-            font-family: 'Varela Round';
+            font-family: 'VarelaRound';
             src: url('assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
             font-weight: 400;
             font-style: normal;
             font-display: swap;
         }
         @font-face {
-            font-family: 'Uranus Pixel';
+            font-family: 'UranusPixel';
             src: url('assets/fonts/UranusPixel/Uranus_Pixel_11Px.woff2') format('woff2');
             font-weight: 400;
             font-style: normal;
@@ -56,6 +56,13 @@
         @font-face {
             font-family: 'ClawdMono';
             src: url('assets/fonts/ClawdMono/ClawdMono.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'YomengScript';
+            src: url('assets/fonts/YomengScript/YomengScript.woff2') format('woff2');
             font-weight: 400;
             font-style: normal;
             font-display: swap;
@@ -81,24 +88,25 @@
             li {
                 display: flex;
                 gap: 0.84vw;
+
+                a {
+                    color: #333333;
+                    text-decoration: none;
+                    display: block;
+                    padding: 1vh 1.2vw;
+                    font-size: 0.9em;
+                    border-radius: 999vh;
+                    background-color: #0000000D;
+                    transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
+                }
+                a:hover {
+                    background-color: #0000001A;
+                    box-shadow: 0 0.5vh 1.5vh #37AEA233;
+                    transform: translateY(-0.2vh);
+                }
             }
 
-            a {
-                color: #333333;
-                text-decoration: none;
-                display: block;
-                padding: 1vh 1.2vw;
-                font-size: 0.9em;
-                border-radius: 999vh;
-                background-color: #0000000D;
-                transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
-            }
 
-            a:hover {
-                background-color: #0000001A;
-                box-shadow: 0 0.5vh 1.5vh #37AEA233;
-                transform: translateY(-0.2vh);
-            }
 
             .logo {
                 margin-right: auto;
@@ -113,7 +121,7 @@
             }
 
             .logo .logo-text {
-                font-family: 'Varela Round', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+                font-family: 'VarelaRound', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
                 font-size: 1.6em;
                 font-weight: 500;
                 color: #37AEA2;
@@ -176,7 +184,7 @@
                 box-shadow: 0 0 1.1vh #E5737333;
 
                 .about-me-text {
-                    font-family: 'ClawdMono', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+                    font-family: 'YomengScript', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
                     color: #8a2f3f;
                     font-size: clamp(27px, 2.5vw, 47px);
                 }
@@ -211,7 +219,7 @@
                 border: 1px solid #FFFFFF59;
                 box-shadow: 0 0 1.1vh #64B5F533;
                 .game-profile-text {
-                    font-family: 'Uranus Pixel', "PingFang SC", "Microsoft YaHei", sans-serif;
+                    font-family: 'UranusPixel', "PingFang SC", "Microsoft YaHei", sans-serif;
                     color: #2c3e6b;
                     font-size: clamp(25px, 2.4vw, 46px);
                 }
@@ -223,19 +231,19 @@
                 box-shadow: 0 1.3vh 2.6vh #64B5F540, inset 0 1px 0 #FFFFFF99;
             }
 
-            .test {
+            .github {
                 background-color: #FFD54F2E;
                 border: 1px solid #FFFFFF59;
                 box-shadow: 0 0 1.1vh #FFD54F3D;
-                .test-text {
-                    font-family: 'Nnv Trien', "PingFang SC", "Microsoft YaHei", sans-serif;
+                .github-text {
+                    font-family: 'ClawdMono', "PingFang SC", "Microsoft YaHei", sans-serif;
                     color: #c1820a;
                     font-size: clamp(25px, 2vw, 46px);
                 }
-                .test-images {
+                .github-images {
                 }
             }
-            .test:hover {
+            .github:hover {
                 transform: translateY(-8px);
                 box-shadow: 0 1.3vh 2.6vh #FFD54F4D, inset 0 1px 0 #FFFFFF99;
             }
@@ -250,36 +258,36 @@
             <span class="logo-text">Wisp Breeze</span>
         </li>
         <li>
-            <a href="#">联系我</a>
-            <a href="#">知识产权</a>
+            <a class="contact" href="contact.html">联系我</a>
+            <a class="ownership" href="ownership.html">知识产权</a>
         </li>
     </ul>
 </nav>
 <div class="scene">
-    <a href="#" class="about-me">
+    <a href="about.html" class="about-me">
         <h2 class="about-me-text">关于我</h2>
         <div class="about-me-images">
 
         </div>
     </a>
 
-    <a href="#" class="portfolio">
+    <a href="portfolio.html" class="portfolio">
         <h2 class="portfolio-text">作品集</h2>
         <div class="portfolio-images">
 
         </div>
     </a>
 
-    <a href="#" class="game-profile">
+    <a href="profile.html" class="game-profile">
         <h2 class="game-profile-text">游戏档案</h2>
         <div class="game-profile-images">
 
         </div>
     </a>
 
-    <a href="#" class="test">
-        <h2 class="test-text">预留</h2>
-        <div class="test-images">
+    <a href="https://github.com/Wisp-Breeze" target="_blank" rel="noopener noreferrer" class="github">
+        <h2 class="github-text">源码仓库</h2>
+        <div class="github-images">
 
         </div>
     </a>

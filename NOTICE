@@ -67,7 +67,7 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
   Varela Round 字体
     来源：Google Fonts
     许可证：SIL Open Font License (OFL)
-    许可证全文：assets/fonts/Varela Round/OFL.txt
+    许可证全文：assets/fonts/VarelaRound/OFL.txt
     该文件为第三方资产，不适用本项目代码的 Elastic License，
     依其自带 OFL 条款使用。
     未修改字体文件。
@@ -105,9 +105,9 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
 
 6. 目录说明
 -----------
-  assets/ui/ 预留用于存放界面控件图标 / UI 素材的目录，当前为空。
-  assets/logo-copyright/ 实施独立权属保护，此处不再存放资产。
-
+assets/ui/          预留用于存放界面控件图标 / UI 素材的目录，当前为空。
+assets/files/       预留用于存放文档 / 附件资产的目录，当前为空。
+assets/logo-copyright/  实施维权归属保护，此处不再存放资产。
 
 7. 联系方式
 -----------

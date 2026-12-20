@@ -60,5 +60,13 @@ const contributing = `
 <ul><li><code>放置于首行，&lt;!-- --&gt;</code></li></ul>
 <pre><code>&lt;!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 --&gt;</code></pre>
 
+<h4>Python（<code>.py</code>）：</h4>
+<ul><li><code>放置于首行，若有编码声明（# -*- coding: utf-8 -*-）则紧随其后&lt;!-- --&gt;</code></li></ul>
+<pre><code>&lt;!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 --&gt;</code></pre>
+
+<h4>PowerShell（<code>.ps1</code>）：</h4>
+<ul><li><code>放置于首行，# 注释&lt;!-- --&gt;</code></li></ul>
+<pre><code>&lt;!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 --&gt;</code></pre>
+
 </div>
 `;

@@ -104,6 +104,18 @@ Markdown（`.md`）：
 <!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 -->
 ````
 
+Python （`.py`）：
+- `放置于首行，# 注释`
+````
+# 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。
+````
+
+PowerShell （`.ps1`）：
+- `放置于首行，# 注释`
+````
+# 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。
+````
+
 ## 网页开头必须声明图标（Favicon & Icons）
 
 所有公开页面（如 `index.html`、`home.html`、`404.html` 等）的 `<head>` 区域，**必须**包含完整的图标声明代码。禁止省略、禁止随意修改路径。

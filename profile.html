@@ -1,0 +1,110 @@
+<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <script src="js/device-detect.js"></script>
+    <title>游戏档案 | Wisp Breeze</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html, body {
+        width: 100vw;
+        height: 100vh;
+        box-sizing: border-box;
+        background-color: #FAFAF8;
+}
+    body {
+    }
+
+    @font-face {
+        font-family: 'VarelaRound';
+        src: url('assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    nav {
+        display: block;
+        background-color: #00000000;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2vh 2vw 2vh 2vw;
+        box-sizing: border-box;
+        box-shadow: 0 0.5vh 1.5vh #e1e1e1ee;
+
+        ul {
+            list-style: none;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.84vw;
+        }
+
+        li {
+            display: flex;
+            gap: 0.84vw;
+            a {
+                color: #333333;
+                text-decoration: none;
+                display: block;
+                padding: 1vh 1.2vw;
+                font-size: 0.9em;
+                border-radius: 999vh;
+                background-color: #0000000D;
+                transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
+            }
+            a:hover {
+                background-color: #0000001A;
+                box-shadow: 0 0.5vh 1.5vh #37AEA233;
+                transform: translateY(-0.2vh);
+            }
+        }
+        .logo {
+            margin-right: auto;
+            display: flex;
+            align-items: center;
+            gap: 0.45vw;
+        }
+
+        .logo img {
+            height: 9vh;
+            display: block;
+        }
+        .logo .logo-text {
+            font-family: 'VarelaRound', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
+            font-size: 1.6em;
+            font-weight: 500;
+            color: #37AEA2;
+            letter-spacing: 0.025em;
+            transform: translateY(-0.2vh);
+            -webkit-text-stroke: 0.03em #37AEA2;
+
+        }
+    }
+</style>
+<body>
+<nav>
+    <ul>
+        <li class="logo">
+            <img src="assets/logo-copyright/Logo_Web_2026-12-16.webp" alt="Wisp Breeze">
+            <span class="logo-text">Wisp Breeze</span>
+        </li>
+        <li>
+            <a href="home.html">返回首页</a>
+        </li>
+    </ul>
+</nav>
+</body>
+</html>

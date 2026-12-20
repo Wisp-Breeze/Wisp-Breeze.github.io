@@ -48,8 +48,6 @@ favicon*.png、favicon.ico、android-chrome-*.png、apple-touch-icon.png、site.
 <p>以下图像由权利人使用腾讯元宝生成，属权利人本人资产，对外发布时依第 0 条标明 AI 生成：</p>
 <p><code>assets/images/index-scene-*.webp</code><br>
 （晨 / 午 / 暮 / 夜，含移动端 -m 版本）</p>
-<p>权利人在此放弃对上述图像的一切权利主张，任何人可自由复制、修改、再分发与商业使用，无需署名、无需授权、无任何限制</p>
-
 
 <h2 id="notice-5">5. 第三方组件</h2>
 

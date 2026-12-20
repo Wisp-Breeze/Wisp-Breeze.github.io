@@ -24,6 +24,7 @@
         background-color: #FAFAF8;
 }
     body {
+        overflow: hidden;
     }
 
     @font-face {
@@ -93,6 +94,47 @@
 
         }
     }
+    .scene {
+        overflow-y: auto;
+        width: 100vw;
+        max-height: 87vh;
+        scroll-snap-type: y mandatory;
+
+        & > * {
+            height: 87vh;
+            scroll-snap-align: start;
+        }
+        .ys {
+            overflow: hidden;
+
+            img {
+                display: block;
+                width: 100%;
+                height: 87vh;
+                object-fit: cover;
+                object-position: center bottom;
+            }
+
+        }
+        .zzz {
+            background-color: #F5D400;
+        }
+        .sr {
+            background-color: #4A7FE0;
+        }
+        .planet {
+            background-color: #7ED957;
+        }
+        .yysls {
+            background-color: #2E8B8B;
+        }
+        .mc {
+            background-color: #5B9E3F;
+        }
+        .steam {
+            background-color: #66C0F4;
+        }
+    }
 </style>
 <body>
 <nav>
@@ -106,5 +148,29 @@
         </li>
     </ul>
 </nav>
+<div class="scene">
+    <div class="ys">
+        <img src="assets/images/profile/profile-scene-dusk-ys.webp" alt="ys">
+
+    </div>
+    <div class="zzz">
+
+    </div>
+    <div class="sr">
+
+    </div>
+    <div class="planet">
+
+    </div>
+    <div class="yysls">
+
+    </div>
+    <div class="mc">
+
+    </div>
+    <div class="steam">
+
+    </div>
+</div>
 </body>
 </html>

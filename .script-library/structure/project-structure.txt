@@ -3,6 +3,7 @@ Wisp-Breeze.github.io/
 ├── 404.html
 ├── ai-content-compliance.md
 ├── CONTRIBUTING.md
+├── DISCLAIMER.md
 ├── home-m.html
 ├── home.html
 ├── index-m.html
@@ -42,14 +43,16 @@ Wisp-Breeze.github.io/
 │   │   ├── favicon.ico
 │   │   └── site.webmanifest
 │   ├── images/
-│   │   ├── index-scene-dusk-m.webp
-│   │   ├── index-scene-dusk.webp
-│   │   ├── index-scene-morn-m.webp
-│   │   ├── index-scene-morn.webp
-│   │   ├── index-scene-night-m.webp
-│   │   ├── index-scene-night.webp
-│   │   ├── index-scene-noon-m.webp
-│   │   └── index-scene-noon.webp
+│   │   └── index/
+│   │       ├── index-scene-dusk-m.webp
+│   │       ├── index-scene-dusk.webp
+│   │       ├── index-scene-morn-m.webp
+│   │       ├── index-scene-morn.webp
+│   │       ├── index-scene-night-m.webp
+│   │       ├── index-scene-night.webp
+│   │       ├── index-scene-noon-m.webp
+│   │       ├── index-scene-noon.webp
+│   │       └── source.jpg
 │   ├── logo-copyright/
 │   │   ├── COPYRIGHT.md
 │   │   ├── LICENSE-LOGO
@@ -65,13 +68,7 @@ Wisp-Breeze.github.io/
 ├── js/
 │   └── device-detect.js
 ├── ownership/
-│   ├── ai-content-compliance.js
-│   ├── contributing.js
-│   ├── copyright.js
-│   ├── Introduction.js
-│   ├── license-logo.js
-│   ├── license.js
-│   └── notice.js
+│   └── Introduction.js
 ├── .gitignore
 ├── .idea/
 │   ├── misc.xml
@@ -83,6 +80,10 @@ Wisp-Breeze.github.io/
 │   │   └── project.xml
 │   └── .gitignore
 ├── .script-library/
+│   ├── copyright/
+│   │   ├── copyright-header.py
+│   │   ├── Manual.md
+│   │   └── run.ps1
 │   ├── structure/
 │   │   ├── Manual.md
 │   │   ├── run.ps1
@@ -90,6 +91,8 @@ Wisp-Breeze.github.io/
 │   │   └── __pycache__/
 │   └── .script-library.iml
 └── .test/
+    ├── 记事本.md
+    ├── copyright-test/
     ├── files/
     │   └── test-page.pdf
     └── imagre/

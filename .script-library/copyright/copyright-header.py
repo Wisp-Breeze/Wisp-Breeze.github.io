@@ -1,4 +1,4 @@
-# 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。
+# 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。
 # -*- coding: utf-8 -*-
 """
 通用版权头扫描器（只读，不修改任何文件）：

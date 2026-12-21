@@ -1,4 +1,4 @@
-<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依 Elastic 许可证授权，详见 LICENSE。 -->
+<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 -->
 # AI 生成内容合规承诺
 
 本文档说明本项目对 AI 生成内容的处理方式，以及去除 AI 显式水印的
@@ -6,7 +6,7 @@
 
 ## 1. 适用范围
 
-本项目部分图像资产（见 `NOTICE` 第 4 条，assets/images/index-scene-*.webp）
+本项目部分图像资产（见 `NOTICE` 第 1 条，assets/images/index/index-scene-*.webp）
 由权利人使用腾讯元宝（Tencent Yuanbao）生成。
 
 ## 2. 关于 AI 标识
@@ -23,7 +23,7 @@ AI 生成内容原则上应添加显式标识（"AI 生成"水印）。本人在
 传播时的法定标识义务。
 
 > 该规则原文版权归腾讯所有，仅作本项目合规依据留存与备查，见
-> `TencentYuanbao-AI-Watermark-Removal-Related.md`（存档，不对外主张）。
+> `TencentYuanbao-AI-Watermark-Removal-Rules.md`（存档，不对外主张）。
 > 官方现行条款以《腾讯元宝用户服务协议》为准：
 > https://rule.tencent.com/rule/202403110001
 
@@ -39,5 +39,5 @@ AI 生成内容原则上应添加显式标识（"AI 生成"水印）。本人在
 ## 5. 相关文件
 
 - `NOTICE` 第 0 条：AI 生成内容声明（权属 + 标识 + 水印摘要）
-- `NOTICE` 第 4 条：AI 生成图像资产清单与授权
+- `NOTICE` 第 1 条：AI 生成图像资产清单
 - 《腾讯元宝用户服务协议》第 5.3 条：生成内容权利归属

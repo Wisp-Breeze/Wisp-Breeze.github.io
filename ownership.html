@@ -120,38 +120,24 @@
         }
 
         .part {
-            width: 80vw;
             max-height: 87.5vh;
-            padding: 2vh 2vw;
+            padding: 3vh 3vw;
             overflow-y: auto;
 
-            .logo-ownership{
-                padding: 1.5vmin;
-                background-color: #e0f2f1;
-                width: 53vmin;
-                height: 53vmin;
-                border-radius: 15px;
-                img{
-                    height: 50vmin;
-                    border-radius: 15px;
-                    display: block;
-                }
-            }
 
-            .top-noe{
+            .top-noe {
                 margin-top: 0;
             }
+
             h1 {
                 margin-top: 2em;
+                font-size: 1.5em;
             }
-            h2 {
-                margin-top: 1.5em;
-            }
-
         }
     }
 </style>
 <body>
+
 <nav class="main-navigation">
     <ul>
         <li class="logo">
@@ -163,20 +149,28 @@
         </li>
     </ul>
 </nav>
+
 <div class="scene">
     <nav class="sub-navigation">
         <a href="#introduction">导言</a>
+        <a href="#license">仅参考代码许可协议</a>
 
     </nav>
 
     <div class="part">
         <h1 id="introduction" class="top-noe">导言:</h1>
         <div id="introduction-box"></div>
-        </div>
+
+        <h1 id="license">仅参考代码许可协议:</h1>
+        <div id="license-box"></div>
     </div>
 </div>
 <!-- 导言 -->
 <script src="ownership/Introduction.js"></script>
 <script>document.getElementById('introduction-box').innerHTML = Introduction;</script>
+
+<script src="ownership/LICENSE/LICENSE.js"></script>
+<script>document.getElementById('license-box').innerHTML = LICENSE;</script>
+
 </body>
 </html>

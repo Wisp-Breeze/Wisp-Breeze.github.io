@@ -32,10 +32,10 @@ https://rule.tencent.com/rule/202403110001
 1. AI 生成图像资产
 ------------------
 
-  由权利人使用腾讯元宝基于第三方素材加工生成的 AI 衍生图像
-  对外发布时依第 0 条标明 AI 生成：
-  assets/images/index/index-scene-*.webp
-    （晨 / 午 / 暮 / 夜，含移动端 -m 版本）
+由权利人使用腾讯元宝基于第三方素材加工生成的 AI 衍生图像
+对外发布时依第 0 条标明 AI 生成：
+assets/images/index/index-scene-*.webp
+（晨 / 午 / 暮 / 夜，含移动端 -m 版本）
 
 2. 源代码 / 代码资产
 --------------------
@@ -50,25 +50,23 @@ https://rule.tencent.com/rule/202403110001
 Wisp Breeze 图形徽标、"Wisp Breeze" 名称及其一切衍生形态，均为
 Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
 
-  徽标不受上述《仅参考代码许可协议》约束。
-  权属声明：assets/logo-copyright/COPYRIGHT.md
-  使用政策 / 授权方式：assets/logo-copyright/LICENSE-LOGO
+权属声明：assets/logo-copyright/COPYRIGHT.md
+使用政策 / 授权方式：assets/logo-copyright/LICENSE-LOGO
 
 
 4. 徽标衍生文件
 ----------------
 以下文件为徽标的衍生使用形态，权属与第 3 条一致：
 
-  assets/icons/下全部 网站 / PWA 图标：
-    favicon*.png、favicon.ico、
-    android-chrome-*.png、apple-touch-icon.png、site.webmanifest
-  assets/logo-copyright/ 目录下全部徽标源文件与声明文件
+assets/icons/下全部 网站 / PWA 图标：
+favicon*.png、favicon.ico、
+android-chrome-*.png、apple-touch-icon.png、site.webmanifest
+assets/logo-copyright/ 目录下全部徽标源文件与声明文件
 
-5.资产细明
+5.资产明细
 （1）自有资产
 
-    以下资产由权利人（Wisp Breeze / 李凌云）独立原创，
-    著作权归权利人所有，不受本项目代码许可证（LICENSE）约束。
+    以下资产由权利人（Wisp Breeze / 李凌云）独立原创，著作权归权利人所有。
 
     品牌徽标（Logo）
       - 权属：Wisp Breeze 图形徽标及 "Wisp Breeze" 名称为权利人原创。
@@ -82,8 +80,7 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
          · Logo_Universal_2026-12-16.png   通用版
          · Logo_Web_2026-12-16.webp        Web 版
          · Logo_AI_Reference_2026-12-16.png  AI 参考图（仅创作参考，非成品资产）
-      - 备注：徽标为专有资产，不适用代码许可证；
-              AI 参考图仅为创作过程素材，不计入原创成品。
+      - 备注：徽标为专有资产；AI 参考图仅为创作过程素材，不计入原创成品。
 
     网站 / PWA 图标（Icons）
       - 权属：均为①徽标的衍生使用形态，权属与徽标一致。
@@ -96,82 +93,77 @@ Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
 
 （2）第三方资产
 
-  封面页背景图
-    内容源：https://www.bilibili.com/opus/788170251851268097?from=search&spm_id_from=333.337.0.0
-    内容发布者：_浑金白玉_
-    版权归属方：上海米哈游网络科技股份有限公司
-    作品来源：《原神》游戏画面（提瓦特场景）
-    权利声明：© miHoYo. All rights reserved.
-    资产类型：AI 衍生图（图生图 + 风格化 + 光影时段调整）
-    生成工具：腾讯元宝（Tencent Yuanbao）
-    加工说明：油画笔触风格化；调整光影呈现四时段（晨/午/暮/夜
-    用途：封面页背景图
-    使用范围：非商用
-    产出文件：
-        · assets/images/index/index-scene-dusk.webp / index-scene-dusk-m.webp
-        · assets/images/index/index-scene-morn.webp / index-scene-morn-m.webp
-        · assets/images/index/index-scene-noon.webp / index-scene-noon-m.webp
-        · assets/images/index/index-scene-night.webp / index-scene-night-m.webp
-    原始内容存档：
-        · assets/images/index/source.jpg
+    封面页背景图
+        内容源：https://www.bilibili.com/opus/788170251851268097?from=search&spm_id_from=333.337.0.0
+        内容发布者：_浑金白玉_
+        版权归属方：上海米哈游网络科技股份有限公司
+        作品来源：《原神》游戏画面（提瓦特场景）
+        权利声明：© miHoYo. All rights reserved.
+        资产类型：AI 衍生图（图生图 + 风格化 + 光影时段调整）
+        生成工具：腾讯元宝（Tencent Yuanbao）
+        加工说明：油画笔触风格化；调整光影呈现四时段（晨/午/暮/夜
+        用途：封面页背景图
+        使用范围：非商用
+        产出文件：
+            · assets/images/index/index-scene-dusk.webp / index-scene-dusk-m.webp
+            · assets/images/index/index-scene-morn.webp / index-scene-morn-m.webp
+            · assets/images/index/index-scene-noon.webp / index-scene-noon-m.webp
+            · assets/images/index/index-scene-night.webp / index-scene-night-m.webp
+        原始内容存档：
+            · assets/images/index/source.jpg
 
-  Varela Round 字体
-    来源：Google Fonts
-    许可证：SIL Open Font License (OFL)
-    许可证全文：assets/fonts/VarelaRound/OFL.txt
-    该文件为第三方资产，不适用本项目代码的《仅参考代码许可协议》，
-    依其自带 OFL 条款使用。
-    未修改字体文件。
+    Varela Round 字体
+        来源：Google Fonts
+        许可证：SIL Open Font License (OFL)
+        许可证全文：assets/fonts/VarelaRound/OFL.txt
+        该文件为第三方资产，依其自带 OFL 条款使用。
+        未修改字体文件。
 
-  天王星像素 (Uranus Pixel 11Px) 字体
-    来源: https://github.com/scott0107000/Uranus-Pixel
-    作者: Luke Liu
-    版权方: 文泉驿信任委员会 (Board of Trustees), FangQ, Firefly
-    许可证: GNU General Public License v2
-    许可证全文: assets/fonts/UranusPixel/LICENSE.txt
-    该文件为第三方资产，不适用本项目代码的《仅参考代码许可协议》,
-    依其自带 GPL-2.0 条款使用。本项目仅作网页字体引用,
-    未修改字体文件。
+    天王星像素 (Uranus Pixel 11Px) 字体
+        来源: https://github.com/scott0107000/Uranus-Pixel
+        作者: Luke Liu
+        版权方: 文泉驿信任委员会 (Board of Trustees), FangQ, Firefly
+        许可证: GNU General Public License v2
+        许可证全文: assets/fonts/UranusPixel/LICENSE.txt
+        该文件为第三方资产，依其自带 GPL-2.0 条款使用。本项目仅作网页字体引用,
+        未修改字体文件。
 
-  平方上上谦体 (PingFangSSQianTi) 字体
-    来源: 罗庄区平方造字设计中心
-    授权方式: 作者声明 (免费商用, 无标准开源许可证文本)
-    授权公告: assets/fonts/PingFangSSQianTi/平方上上谦体_授权公告.pdf
-    该文件为第三方资产, 不适用本项目代码的《仅参考代码许可协议》,
-    依作者公开发布的授权公告条款使用。本项目仅作网页字体引用,
-    未修改字体文件。
+    平方上上谦体 (PingFangSSQianTi) 字体
+        来源: 罗庄区平方造字设计中心
+        授权方式: 作者声明 (免费商用, 无标准开源许可证文本)
+        授权公告: assets/fonts/PingFangSSQianTi/平方上上谦体_授权公告.pdf
+        该文件为第三方资产, 依作者公开发布的授权公告条款使用。本项目仅作网页字体引用,
+        未修改字体文件。
 
-  ClawdMono 字体（爪迹等宽 Clawd Mono）
-    来源: https://github.com/Carlown/Clawd-Mono/
-    作者: Carlown
-    版本: v1.0
-    许可证: Arphic Public License
-    许可证全文: assets/fonts/ClawdMono/LICENSE-ARPHIC.txt
-    该文件为第三方资产, 不适用本项目代码的《仅参考代码许可协议》,
-    依其自带 Arphic 条款使用。本项目仅作网页字体引用,
-    未修改字体文件。
+    ClawdMono 字体（爪迹等宽 Clawd Mono）
+        来源: https://github.com/Carlown/Clawd-Mono/
+        作者: Carlown
+        版本: v1.0
+        许可证: Arphic Public License
+        许可证全文: assets/fonts/ClawdMono/LICENSE-ARPHIC.txt
+        该文件为第三方资产, 依其自带 Arphic 条款使用。本项目仅作网页字体引用,
+        未修改字体文件。
 
-  YomengScript（有梦体）字体
-    来源: https://github.com/l-thoms/YomengScript-Font
-    作者: Thoms Liu
-    许可证: SIL Open Font License 1.1
-    许可证全文: assets/fonts/YomengScript/SIL_Open_Font_License_1.1.txt
-    该文件为第三方资产，不适用本项目代码的《仅参考代码许可协议》，
-    依其自带 OFL 1.1 条款使用。本项目仅作网页字体引用，
-    未修改字体文件。
+    YomengScript（有梦体）字体
+        来源: https://github.com/l-thoms/YomengScript-Font
+        作者: Thoms Liu
+        许可证: SIL Open Font License 1.1
+        许可证全文: assets/fonts/YomengScript/SIL_Open_Font_License_1.1.txt
+        该文件为第三方资产，依其自带 OFL 1.1 条款使用。本项目仅作网页字体引用，
+        未修改字体文件。
 
-除上述条目外，本项目未引入其他第三方资产。
+    除上述条目外，本项目未引入其他第三方资产。
 
 6. 联系方式
 -----------
 徽标授权、商务合作等事宜，请联系：
 
-  邮箱：lilingyun0092@outlook.com（首选）
-  QQ：  2859588342（请注明来意）
+邮箱：lilingyun0092@outlook.com（首选）
+QQ：  2859588342（请注明来意）
 
 欢迎技术交流与一般话题沟通；恕不处理推销与商业广告。
 
 
 ---
 本 NOTICE 的修订历史以 git 提交记录为准。
-© 2026 Wisp Breeze（李凌云）. 保留所有权利。
+© 2026 Wisp Breeze（李凌云）. 保留所有权利.

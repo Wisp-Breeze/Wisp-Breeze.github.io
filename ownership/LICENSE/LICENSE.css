@@ -1,0 +1,40 @@
+.license {
+    padding: 3vmin;
+    border-radius: 8px;
+    margin-top: 20px;
+    background-color: #F0F6FF;
+    box-shadow: 0 0 1px #1D4ED8;
+
+    h2{
+        .license-tags{
+            & > *{
+                display: inline-block;
+                padding: 2px 6px;
+                font-size: 0.6rem;
+                border-radius: 999px;
+            }
+            .license-tag-1{
+                color: #b91c1c;
+                background-color: #fef2f2;
+                border: 1px solid #f87171;
+
+            }
+            .license-tag-2{
+                color: #ca8a04;
+                background-color: #fffbeb;
+                border: 1px solid #facc15;
+            }
+        }
+    }
+    & > h3{
+        padding-left: 12px;
+        border-left: 4px solid #3b82f6;
+        margin-top: 36px;
+    }
+    hr{
+        margin-top: 2vh;
+    }
+    p{
+        margin-top: 5px;
+    }
+}

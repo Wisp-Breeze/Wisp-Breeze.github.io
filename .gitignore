@@ -29,7 +29,7 @@ Template.html
 !home-m.html
 !404.html
 !404-m.html
-!ownership.html
-!ownership-m.html
+!ownership/ownership.html
+!ownership/ownership-m.html
 !assets/
 !js/

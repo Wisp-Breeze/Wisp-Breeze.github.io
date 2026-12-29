@@ -1,0 +1,39 @@
+.license-script {
+    padding: 3vmin;
+    border-radius: 8px;
+    margin-top: 20px;
+    background-color: #F0F6FF;
+    box-shadow: 0 0 1px #1D4ED8;
+
+    h2{
+        .license-script-tags{
+            & > *{
+                display: inline-block;
+                padding: 2px 6px;
+                font-size: 0.72rem;
+                border-radius: 999px;
+            }
+            .license-script-tag-1{
+                color: #1D4ED8;
+                background-color: #EFF6FF;
+                border: 1px solid #93C5FD;
+            }
+            .license-script-tag-2{
+                    color: #3D6B57;
+                    background-color: #E1EFE8;
+                    border: 1px solid #6B9E85;
+            }
+        }
+    }
+    & > h3{
+        padding-left: 12px;
+        border-left: 4px solid #3b82f6;
+        margin-top: 36px;
+    }
+    hr{
+        margin-top: 2vh;
+    }
+    p{
+        margin-top: 5px;
+    }
+}

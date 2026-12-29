@@ -1,9 +1,8 @@
-Wisp Breeze (Wisp-Breeze.github.io)
-====================================
 © 2026 Wisp Breeze（李凌云）. 保留所有权利（All Rights Reserved）.
 
-本文件为项目资产权属总览声明（NOTICE）。各部分的详细条款见下方
-对应文件，本文件与其指向的文件共同构成完整权属说明。
+Wisp Breeze (Wisp-Breeze.github.io)
+本文件为项目资产权属总览声明（NOTICE）。
+各部分的详细条款见下方对应文件，本文件与其指向的文件共同构成完整权属说明。
 
 
 0. AI 生成内容声明
@@ -39,16 +38,16 @@ assets/images/index/index-scene-*.webp
 
 2. 源代码 / 代码资产
 --------------------
-本项目源代码（HTML / JavaScript / CSS 及相关脚本）以
-《仅参考代码许可协议》授权。
-
+本项目源代码（HTML / JavaScript / CSS 及相关源码）以《仅参考代码许可协议》授权。
 详见：LICENSE
+
+本项目指定区域（.script-library/）脚本源代码（py / js/ ps1 及相关源码）以《MIT 许可证》授权,不受《仅参考代码许可协议》管理。
+详见：.script-library/LICENSE-SCRIPT
 
 
 3. 徽标 / 商标
 --------------
-Wisp Breeze 图形徽标、"Wisp Breeze" 名称及其一切衍生形态，均为
-Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
+Wisp Breeze 图形徽标、"Wisp Breeze" 名称及其一切衍生形态，均为Wisp Breeze（李凌云）的原创作品，著作权与商标权另行主张。
 
 权属声明：assets/logo-copyright/COPYRIGHT.md
 使用政策 / 授权方式：assets/logo-copyright/LICENSE-LOGO
@@ -129,16 +128,17 @@ assets/logo-copyright/ 目录下全部徽标源文件与声明文件
         未修改字体文件。
 
     平方上上谦体 (PingFangSSQianTi) 字体
-        来源: 罗庄区平方造字设计中心
-        授权方式: 作者声明 (免费商用, 无标准开源许可证文本)
-        授权公告: assets/fonts/PingFangSSQianTi/平方上上谦体_授权公告.pdf
-        该文件为第三方资产, 依作者公开发布的授权公告条款使用。本项目仅作网页字体引用,
-        未修改字体文件。
+        来源： https://www.maoken.com/freefonts/21990.html
+        作者： 罗庄区平方造字设计中心
+        授权公告： http://www.pfzzsj.com/index4.html
+        代理授权方：猫啃网（上海驿创信息技术有限公司）
+        授权：assets/fonts/PingFangSSQianTi/字体授权证书.pdf
+        证书编号：CER20261228140251
+        该文件为第三方资产，依字体授权证书条款使用；仅作网页字体引用，未修改。
 
     ClawdMono 字体（爪迹等宽 Clawd Mono）
         来源: https://github.com/Carlown/Clawd-Mono/
         作者: Carlown
-        版本: v1.0
         许可证: Arphic Public License
         许可证全文: assets/fonts/ClawdMono/LICENSE-ARPHIC.txt
         该文件为第三方资产, 依其自带 Arphic 条款使用。本项目仅作网页字体引用,
@@ -147,9 +147,9 @@ assets/logo-copyright/ 目录下全部徽标源文件与声明文件
     YomengScript（有梦体）字体
         来源: https://github.com/l-thoms/YomengScript-Font
         作者: Thoms Liu
-        许可证: SIL Open Font License 1.1
-        许可证全文: assets/fonts/YomengScript/SIL_Open_Font_License_1.1.txt
-        该文件为第三方资产，依其自带 OFL 1.1 条款使用。本项目仅作网页字体引用，
+        许可证: SIL Open Font License
+        许可证全文: assets/fonts/YomengScript/SIL_Open_Font_License.txt
+        该文件为第三方资产，依其自带 OFL 条款使用。本项目仅作网页字体引用，
         未修改字体文件。
 
     除上述条目外，本项目未引入其他第三方资产。

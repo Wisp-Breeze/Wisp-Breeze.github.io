@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
-    <link rel="icon" href="assets/icons/favicon.ico">
-    <link rel="manifest" href="assets/icons/site.webmanifest">
-    <script src="js/device-detect.js"></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16x16.png">
+    <link rel="icon" href="../assets/icons/favicon.ico">
+    <link rel="manifest" href="../assets/icons/site.webmanifest">
+    <script src="../js/device-detect.js"></script>
     <title>知识产权 | Wisp Breeze</title>
     <style>
         * {
@@ -33,7 +33,7 @@
 
         @font-face {
             font-family: 'VarelaRound';
-            src: url('assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
+            src: url('../assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
             font-weight: 400;
             font-style: normal;
             font-display: swap;
@@ -239,11 +239,11 @@
 <nav class="main-navigation">
     <ul>
         <li class="logo">
-            <img src="assets/logo-copyright/Logo_Web_2026-12-16.webp" alt="Wisp Breeze">
+            <img src="../assets/logo-copyright/Logo_Web_2026-12-16.webp" alt="Wisp Breeze">
             <span class="logo-text">Wisp Breeze</span>
         </li>
         <li>
-            <a href="home-m.html">返回首页</a>
+            <a href="../home-m.html">返回首页</a>
         </li>
     </ul>
 </nav>
@@ -251,6 +251,7 @@
     <nav class="sub-navigation">
         <a href="#introduction">导言</a>
         <a href="#LICENSE">仅参考代码许可协议</a>
+        <a href="#NOTICE">项目资产权属声明</a>
     </nav>
 
     <div class="part">
@@ -259,13 +260,21 @@
 
         <h1 id="LICENSE">仅参考代码许可协议:</h1>
         <div id="LICENSE-box"></div>
+
+        <h1 id="NOTICE">项目资产权属声明:</h1>
+        <div id="NOTICE-box"></div>
     </div>
 </div>
 <!-- 导言 -->
-<script src="ownership/Introduction.js"></script>
+<script src="Introduction.js"></script>
 <script>document.getElementById('introduction-box').innerHTML = Introduction;</script>
 
-<script src="ownership/LICENSE/LICENSE.js"></script>
+<!-- 仅参考代码许可协议 -->
+<script src="LICENSE/LICENSE.js"></script>
 <script>document.getElementById('LICENSE-box').innerHTML = LICENSE;</script>
+
+<!-- 项目资产权属声明 -->
+<script src="NOTICE/NOTICE.js"></script>
+<script>document.getElementById('NOTICE-box').innerHTML = NOTICE;</script>
 </body>
 </html>

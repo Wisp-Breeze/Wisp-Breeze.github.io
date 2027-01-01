@@ -1,3 +1,4 @@
+/* 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 */
 
 .notice{
     padding: 3vmin;
@@ -187,6 +188,7 @@
                 .notice-4_2_1_2{color: #5B6B7B;}
                 .notice-4_2_1_2:hover{color: #2F6FB0;}
             }
+
             .notice-4_2_2{
                 padding: 3vmin;
                 border-radius: 8px;
@@ -351,6 +353,40 @@
                 }
                 .notice-4_2_6_1{color: #5B6B7B;}
                 .notice-4_2_6_1:hover{color: #2F6FB0;}
+            }
+            .notice-4_2_7{
+                padding: 3vmin;
+                border-radius: 8px;
+                background-color: #FFFBEB;
+                border: 1px solid #FACC15;
+                margin-top: 20px;
+
+                .notice-4_2_7-tags {
+                    & > * {
+                        display: inline-block;
+                        padding: 2px 6px;
+                        font-size: 0.72rem;
+                        border-radius: 999px;
+                    }
+                    .notice-4_2_7-tag-1 {
+                        color: #1D4ED8;
+                        background-color: #F0F6FF;
+                        border: 1px solid #1D4ED8;
+
+                    }
+                    .notice-4_2_7-tag-2 {
+                        color: #ca8a04;
+                        background-color: #fffbeb;
+                        border: 1px solid #facc15;
+                    }
+                    .notice-4_2_7-tag-3 {
+                        color: #B91C1C;
+                        background-color: #FEF2F2;
+                        border: 1px solid #F87171;
+                    }
+                }
+                .notice-4_2_7_1{color: #5B6B7B;}
+                .notice-4_2_7_1:hover{color: #2F6FB0;}
             }
         }
     }

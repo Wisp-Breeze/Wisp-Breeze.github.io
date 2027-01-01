@@ -1,3 +1,4 @@
+// 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 const NOTICE_CSS = `
 <link rel="stylesheet" href="/ownership/NOTICE/NOTICE.css">
 `;
@@ -34,6 +35,7 @@ ${NOTICE_CSS}
             <h3 class="notice-1_3">1. AI 生成图像资产</h3>
                 <p>由权利人使用腾讯元宝基于第三方素材加工生成的 AI 衍生图像，对外发布时依第 0 条标明 AI 生成：</p>
                 <p>assets/images/index/index-scene-*.webp（晨 / 午 / 暮 / 夜，含移动端 -m 版本）</p>
+                <p>assets/images/profile/profile-scene-mc.webp</p>
         </div>
 
         <div class="notice-2">
@@ -256,6 +258,39 @@ ${NOTICE_CSS}
                     <p>许可证：SIL Open Font License</p>
                     <p>许可证全文：assets/fonts/YomengScript/SIL_Open_Font_License.txt</p>
                     <p>该文件为第三方资产，依其自带 OFL 条款使用；仅作网页字体引用，未修改。</p>
+                </div>
+                
+                <div class="notice-4_2_7">
+                    <h5>
+                    游戏档案页 MC 区背景图
+                        <span class="notice-4_2_7-tags">
+                            <span class="notice-4_2_7-tag-1">群体所有</span>
+                            <span class="notice-4_2_7-tag-2">AI衍生</span>
+                            <span class="notice-4_2_7-tag-3">非商用</span>
+                        </span>
+                    </h5>
+                    <p>内容源：
+                        <a  class="notice-4_2_7_1"
+                            href="https://viewtea-mc.github.io/"
+                            target="_blank"
+                            rel="noopener"
+                        >
+                        https://viewtea-mc.github.io
+                        </a>
+                    </p>
+                    <p>拍摄/署名：观茶境社区 · 全体玩家</p>
+                    <p>性质：第三方资产（Minecraft 游戏内拍照作品）</p>
+                    <p>画面内容版权：© Mojang Studios / Microsoft. All rights reserved.</p>
+                    <p>Minecraft 名称及相关资产为 Mojang/Microsoft 商标</p>
+                    <p>摄影著作权：© 2025 观茶境社区全体玩家（游戏内拍照、含取景与参数调整，共享、不主张独占）</p>
+                    <p>使用依据：Mojang《Minecraft 使用准则》，非商业纪念用途</p>
+                    <p>资产类型：AI 处理图（游戏内拍照 + AI 去除隐私信息）</p>
+                    <p>处理工具：腾讯元宝（Tencent Yuanbao）</p>
+                    <p>加工说明：AI 去除玩家 ID 名牌框并修复遮挡纹理；加白色纪念水印「©2025 茶观境 · 纪念」</p>
+                    <p>隐私处理：已移除玩家 ID 等可识别信息（AI 修补）</p>
+                    <p>产出文件：</p>
+                    <p>assets/images/profile/profile-scene-mc.webp</p>
+                    <p>免责：本图非 Mojang/Microsoft 官方产品，不暗示任何背书或关联</p>
                 </div>
 
                 <hr>

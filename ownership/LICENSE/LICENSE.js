@@ -1,4 +1,4 @@
-//版权所有 (c) 2026 Wisp Breeze (Wisp-Breeze.github.io)。保留所有权利。
+// 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 const LICENSE_CSS = `
 <link rel="stylesheet" href="/ownership/LICENSE/LICENSE.css">
 `;

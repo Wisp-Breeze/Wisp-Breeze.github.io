@@ -1,3 +1,4 @@
+' 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 Dim shell, fso, base, query
 Set shell = CreateObject("WScript.Shell")
 Set fso = CreateObject("Scripting.FileSystemObject")

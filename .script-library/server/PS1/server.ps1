@@ -1,3 +1,4 @@
+# 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 $Port = 8000
 
 $inUse = Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue

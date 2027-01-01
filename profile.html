@@ -1,4 +1,4 @@
-<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 -->
+<!-- 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 -->
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -103,24 +103,73 @@
         & > * {
             height: 87vh;
             scroll-snap-align: start;
+            overflow: hidden;
+        }
+        .ys{
+            background-color: #1A1C20;
         }
         .zzz {
-            background-color: #F5D400;
+            background-color: #0A0A0A;
         }
         .sr {
-            background-color: #4A7FE0;
+            background-color: #0A0814;
         }
         .planet {
-            background-color: #7ED957;
-        }
-        .yysls {
-            background-color: #2E8B8B;
+            background-color: #1B3A4B;
         }
         .mc {
-            background-color: #5B9E3F;
+            position: relative;
+            background-color: #F2ECEE;
+
+            .mc-scene {
+                display: block;
+                width: 100%;
+                height: auto;
+                margin-top: -25vh;
+                position: relative;
+                pointer-events: none;
+                z-index: 0;
+            }
+            .mc-mask{
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                background-color: #FDF5F759;
+                inset: 0;
+                z-index: 1;
+            }
+            .mc-mask{
+                .mc-viewtea{
+                    text-decoration: none;
+                    top: 75vh;
+                    left: 2vw;
+                    position: absolute;
+
+                    background-color: #FFFFFF;
+                    color: #80D43B;
+                    border: 2px solid #80D43B;
+
+                    border-radius: 999px;
+                    padding: 1vh 1.6vw;
+
+                    box-shadow: 0 4px 10px #80D43B40;
+
+                    transition:
+                            background-color 0.15s,
+                            color 0.8s,
+                            transform 0.25s,
+                            box-shadow 0.25s;
+                }
+                .mc-viewtea:hover{
+                    background-color: #80D43B;
+                    color: #FFFFFF;
+                    transform: translateY(-4px);
+                    box-shadow: 0 10px 20px #80D43B73;
+                }
+            }
         }
         .steam {
-            background-color: #66C0F4;
+            background-color: #1B2838;
         }
     }
 </style>
@@ -137,6 +186,9 @@
     </ul>
 </nav>
 <div class="scene">
+    <div class="ys">
+
+    </div>
     <div class="zzz">
 
     </div>
@@ -146,11 +198,15 @@
     <div class="planet">
 
     </div>
-    <div class="yysls">
-
-    </div>
-    <div class="mc">
-
+    <div class="mc" id="mc">
+        <img class="mc-scene" src="assets/images/profile/profile-scene-mc.webp" alt="MC" >
+        <div class="mc-mask">
+            <a class="mc-viewtea"
+               href="https://viewtea-mc.github.io/"
+               target="_blank"
+               rel="noopener"
+            >观茶境服务器 · 纪念站点</a>
+        </div>
     </div>
     <div class="steam">
 

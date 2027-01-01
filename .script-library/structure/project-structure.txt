@@ -10,8 +10,6 @@ Wisp-Breeze.github.io/
 ├── index.html
 ├── LICENSE
 ├── NOTICE
-├── ownership-m.html
-├── ownership.html
 ├── profile.html
 ├── README.md
 ├── Template.html
@@ -24,7 +22,7 @@ Wisp-Breeze.github.io/
 │   │   │   └── LICENSE-ARPHIC.txt
 │   │   ├── PingFangSSQianTi/
 │   │   │   ├── PingFangSSQianTi.woff2
-│   │   │   └── 平方上上谦体_授权公告.pdf
+│   │   │   └── 字体授权证书.pdf
 │   │   ├── UranusPixel/
 │   │   │   ├── LICENSE.txt
 │   │   │   └── Uranus_Pixel_11Px.woff2
@@ -32,7 +30,7 @@ Wisp-Breeze.github.io/
 │   │   │   ├── OFL.txt
 │   │   │   └── VarelaRound-Regular.woff2
 │   │   └── YomengScript/
-│   │       ├── SIL_Open_Font_License_1.1.txt
+│   │       ├── SIL_Open_Font_License.txt
 │   │       └── YomengScript.woff2
 │   ├── icons/
 │   │   ├── android-chrome-192x192.png
@@ -68,33 +66,47 @@ Wisp-Breeze.github.io/
 ├── js/
 │   └── device-detect.js
 ├── ownership/
-│   └── Introduction.js
+│   ├── CONTRIBUTING.md
+│   ├── Introduction.js
+│   ├── ownership-m.html
+│   ├── ownership.html
+│   ├── LICENSE/
+│   │   ├── LICENSE.css
+│   │   └── LICENSE.js
+│   ├── LICENSE-SCRIPT/
+│   │   ├── LICENSE-SCRIPT.css
+│   │   └── LICENSE-SCRIPT.js
+│   └── NOTICE/
+│       ├── NOTICE.css
+│       └── NOTICE.js
 ├── .gitignore
 ├── .idea/
 │   ├── misc.xml
 │   ├── modules.xml
 │   ├── vcs.xml
+│   ├── webResources.xml
 │   ├── Wisp-Breeze.github.io.iml
 │   ├── workspace.xml
 │   ├── dictionaries/
 │   │   └── project.xml
-│   └── .gitignore
-├── .script-library/
-│   ├── copyright/
-│   │   ├── copyright-header.py
-│   │   ├── Manual.md
-│   │   └── run.ps1
-│   ├── structure/
-│   │   ├── Manual.md
-│   │   ├── run.ps1
-│   │   ├── update-structure.py
-│   │   └── __pycache__/
-│   └── .script-library.iml
+│   ├── inspectionProfiles/
+│   │   └── Project_Default.xml
+│   ├── .gitignore
+│   └── .idea/
+│       ├── modules.xml
+│       ├── workspace.xml
+│       ├── .gitignore
+│       └── .idea.iml
 └── .test/
-    ├── 记事本.md
+    ├── img.png
+    ├── 记事本-1.md
+    ├── 记事本-2.md
     ├── copyright-test/
     ├── files/
     │   └── test-page.pdf
-    └── imagre/
-        ├── color-swatch.png
-        └── viewport-units.png
+    ├── imagre/
+    │   ├── color-swatch.png
+    │   └── viewport-units.png
+    └── 测试网页/
+        ├── 测试.html
+        └── 测试默认根环境.css

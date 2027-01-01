@@ -1,4 +1,4 @@
-<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 -->
+<!-- 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 -->
 # 开发规范
 
 
@@ -64,56 +64,56 @@
 HTML（`.html`）：
 - `放置于首行，<!DOCTYPE> 之前`
 ````
-<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 -->
+<!-- 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 -->
 ````
 
 JavaScript（`.js`）：
 - `放置于首行，任何代码之前`
 ````
-// 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。
+// 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 ````
 
 CSS（`.css`）：
 - `放置于首行，任何 @charset/规则之前`
 ````
-/* 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 */
+/* 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 */
 ````
 
 JSON / webmanifest（`.json`、`.webmanifest`）：
 - `放置于根对象内部，作为顶层键`
 ````
-"copyright": "版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。"
+"copyright": "版权所有 (c) 2026 Wisp Breeze。保留所有权利。"
 ````
 
 XML / SVG（`.xml`、`.svg`）：
 - `放置于<?xml?> 声明之后，<svg>/根标签之前`
 ````
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 -->
+<!-- 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 -->
 ````
 
 YAML（`.yml`、`.yaml`）：
 - `放置于首行，# 注释`
 ````
-# 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。
+# 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 ````
 
 Markdown（`.md`）：
 - `放置于首行，<!-- -->`
 ````
-<!-- 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。 -->
+<!-- 版权所有 (c) 2026 Wisp Breeze。保留所有权利。 -->
 ````
 
 Python （`.py`）：
 - `放置于首行，# 注释`
 ````
-# 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。
+# 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 ````
 
 PowerShell （`.ps1`）：
 - `放置于首行，# 注释`
 ````
-# 版权所有 © 2026 Wisp Breeze。保留所有权利。依《仅参考代码许可协议》授权，详见 LICENSE。
+# 版权所有 (c) 2026 Wisp Breeze。保留所有权利。
 ````
 
 ## 网页开头必须声明图标（Favicon & Icons）

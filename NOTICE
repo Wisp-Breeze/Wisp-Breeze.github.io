@@ -30,11 +30,13 @@ https://rule.tencent.com/rule/202403110001
 
 1. AI 生成图像资产
 ------------------
-
 由权利人使用腾讯元宝基于第三方素材加工生成的 AI 衍生图像
 对外发布时依第 0 条标明 AI 生成：
-assets/images/index/index-scene-*.webp
-（晨 / 午 / 暮 / 夜，含移动端 -m 版本）
+
+assets/images/index/index-scene-*.webp（晨 / 午 / 暮 / 夜，含移动端 -m 版本）
+
+assets/images/profile/profile-scene-mc.webp
+
 
 2. 源代码 / 代码资产
 --------------------
@@ -151,6 +153,23 @@ assets/logo-copyright/ 目录下全部徽标源文件与声明文件
         许可证全文: assets/fonts/YomengScript/SIL_Open_Font_License.txt
         该文件为第三方资产，依其自带 OFL 条款使用。本项目仅作网页字体引用，
         未修改字体文件。
+
+    游戏档案页 MC 区背景图
+        内容源：https://viewtea-mc.github.io
+        拍摄/署名：观茶境社区 · 全体玩家
+        性质：第三方资产（Minecraft 游戏内拍照作品）
+        画面内容版权：© Mojang Studios / Microsoft. All rights reserved.
+        Minecraft 名称及相关资产为 Mojang/Microsoft 商标
+        摄影著作权：© 2025 观茶境社区全体玩家（游戏内拍照、含取景与参数调整，共享、不主张独占）
+        使用依据：Mojang《Minecraft 使用准则》，非商业纪念用途
+        资产类型：AI 处理图（游戏内拍照 + AI 去除隐私信息）
+        处理工具：腾讯元宝（Tencent Yuanbao）
+        加工说明：AI 去除玩家 ID 名牌框并修复遮挡纹理；加白色纪念水印「©2025 茶观境 · 纪念」
+        隐私处理：已移除玩家 ID 等可识别信息（AI 修补）
+        产出文件：
+            · assets/images/profile/profile-scene-mc.webp
+        免责：本图非 Mojang/Microsoft 官方产品，不暗示任何背书或关联
+
 
     除上述条目外，本项目未引入其他第三方资产。
 

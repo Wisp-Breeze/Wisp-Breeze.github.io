@@ -1,6 +1,7 @@
 Wisp-Breeze.github.io/
 ├── 404-m.html
 ├── 404.html
+├── about.html
 ├── ai-content-compliance.md
 ├── CONTRIBUTING.md
 ├── DISCLAIMER.md
@@ -10,6 +11,7 @@ Wisp-Breeze.github.io/
 ├── index.html
 ├── LICENSE
 ├── NOTICE
+├── portfolio.html
 ├── profile.html
 ├── README.md
 ├── Template.html
@@ -41,16 +43,19 @@ Wisp-Breeze.github.io/
 │   │   ├── favicon.ico
 │   │   └── site.webmanifest
 │   ├── images/
-│   │   └── index/
-│   │       ├── index-scene-dusk-m.webp
-│   │       ├── index-scene-dusk.webp
-│   │       ├── index-scene-morn-m.webp
-│   │       ├── index-scene-morn.webp
-│   │       ├── index-scene-night-m.webp
-│   │       ├── index-scene-night.webp
-│   │       ├── index-scene-noon-m.webp
-│   │       ├── index-scene-noon.webp
-│   │       └── source.jpg
+│   │   ├── index/
+│   │   │   ├── index-scene-dusk-m.webp
+│   │   │   ├── index-scene-dusk.webp
+│   │   │   ├── index-scene-morn-m.webp
+│   │   │   ├── index-scene-morn.webp
+│   │   │   ├── index-scene-night-m.webp
+│   │   │   ├── index-scene-night.webp
+│   │   │   ├── index-scene-noon-m.webp
+│   │   │   ├── index-scene-noon.webp
+│   │   │   └── source.jpg
+│   │   └── profile/
+│   │       ├── profile-scene-mc.webp
+│   │       └── profile-scene-zzz.webp
 │   ├── logo-copyright/
 │   │   ├── COPYRIGHT.md
 │   │   ├── LICENSE-LOGO
@@ -64,7 +69,13 @@ Wisp-Breeze.github.io/
 │   │   └── Logo_Web_2026-12-16.webp
 │   └── ui/
 ├── js/
-│   └── device-detect.js
+│   ├── device-detect.js
+│   └── adapter/
+│       ├── adapter-README.md
+│       ├── index.js
+│       ├── orientation.js
+│       ├── scale.js
+│       └── main.js
 ├── ownership/
 │   ├── CONTRIBUTING.md
 │   ├── Introduction.js
@@ -106,6 +117,7 @@ Wisp-Breeze.github.io/
     │   └── test-page.pdf
     ├── imagre/
     │   ├── color-swatch.png
+    │   ├── GridGgraph.png
     │   └── viewport-units.png
     └── 测试网页/
         ├── 测试.html

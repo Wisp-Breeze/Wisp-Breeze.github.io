@@ -4,26 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
-    <link rel="icon" href="assets/icons/favicon.ico">
-    <link rel="manifest" href="assets/icons/site.webmanifest">
-    <script src="js/device-detect.js"></script>
+    <script src="/master-copy/master-copy.js"></script>
     <title>首页 | Wisp Breeze</title>
     <style>
         /* 移动端设计稿 750×1334（逻辑视口 375×667）：横向用 vw（1vw=3.75px），纵向用 vh（1vh≈6.67px），字号用 em（1em=16px） */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        html, body {
-            width: 100vw;
-            height: 100dvh;
-            box-sizing: border-box;
-            background-color: #FAFAF8;
-        }
         body {
             display: flex;
             flex-direction: column;
@@ -33,13 +17,6 @@
             overflow: hidden;
         }
 
-        @font-face {
-            font-family: 'VarelaRound';
-            src: url('assets/fonts/VarelaRound/VarelaRound-Regular.woff2') format('woff2');
-            font-weight: 400;
-            font-style: normal;
-            font-display: swap;
-        }
         @font-face {
             font-family: 'UranusPixel';
             src: url('assets/fonts/UranusPixel/Uranus_Pixel_11Px.woff2') format('woff2');
@@ -69,68 +46,6 @@
             font-display: swap;
         }
 
-        nav {
-            flex: none;
-            display: block;
-            background-color: #00000000;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1.8vh 4vw;
-            box-sizing: border-box;
-
-            ul {
-                list-style: none;
-                background-color: transparent;
-                display: flex;
-                align-items: center;
-                justify-content: flex-end;
-                gap: 2vw;
-            }
-
-            li {
-                display: flex;
-                gap: 1.8vw;
-
-                a {
-                    color: #333333;
-                    text-decoration: none;
-                    display: block;
-                    padding: 0.9vh 2.6vw;
-                    font-size: 0.7em;
-                    border-radius: 999vh;
-                    background-color: #0000000D;
-                    transition: background-color 0.25s, box-shadow 0.25s, transform 0.25s;
-                }
-                a:hover {
-                    background-color: #0000001A;
-                    box-shadow: 0 0.5vh 1.5vh #37AEA233;
-                    transform: translateY(-0.2vh);
-                }
-            }
-
-            .logo {
-                margin-right: auto;
-                display: flex;
-                align-items: center;
-                gap: 1.2vw;
-            }
-
-            .logo img {
-                height: 5.5vh;
-                display: block;
-            }
-
-            .logo .logo-text {
-                font-family: 'VarelaRound', "SF Pro Rounded", ui-rounded, "PingFang SC", sans-serif;
-                font-size: 1em;
-                font-weight: 500;
-                color: #37AEA2;
-                letter-spacing: 0.025em;
-                white-space: nowrap;
-                transform: translateY(-0.2vh);
-                -webkit-text-stroke: 0.03em #37AEA2;
-            }
-        }
         .scene {
             background-color: #00000000;
             width: 100vw;
@@ -252,18 +167,6 @@
     </style>
 </head>
 <body>
-<nav>
-    <ul>
-        <li class="logo">
-            <img src="assets/logo-copyright/Logo_Web_2026-12-16.webp" alt="Wisp Breeze">
-            <span class="logo-text">Wisp Breeze</span>
-        </li>
-        <li>
-            <a class="contact" href="contact-m.html">联系我</a>
-            <a class="ownership" href="ownership/ownership-m.html">知识产权</a>
-        </li>
-    </ul>
-</nav>
 <div class="scene">
     <a href="about-m.html" class="about-me">
         <h2 class="about-me-text">关于我</h2>
@@ -294,5 +197,9 @@
     </a>
 
 </div>
+<script>
+    WispNav.add('/contact-m.html', '联系我')
+           .add('/ownership/ownership-m.html', '知识产权');
+</script>
 </body>
 </html>
